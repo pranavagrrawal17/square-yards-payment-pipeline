@@ -7,9 +7,13 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import shutil
+import sys
+import tempfile
 from collections import Counter, defaultdict
 from decimal import Decimal
 from pathlib import Path
+from typing import Optional
 
 import pymupdf
 
@@ -58,12 +62,38 @@ def _load_fetched_txt_mail(txt_path: Path) -> MailDocument:
     )
 
 
+NO_INPUTS_MESSAGE = (
+    "No input PDFs found in inputs/mails/ and inputs/attachments/. "
+    "See README 'Input layout'. Nothing was written."
+)
+
+
+def _atomic_replace_outputs(tmp_dir: Path, out_dir: Path) -> None:
+    """Atomically swap completed temporary CSV outputs into `out_dir`."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    # Copy each generated CSV into place via temp file + os.replace on the same filesystem
+    for src_file in sorted(tmp_dir.iterdir()):
+        if not src_file.is_file():
+            continue
+        staged = out_dir / f".{src_file.name}.staging"
+        shutil.copy2(src_file, staged)
+        staged.replace(out_dir / src_file.name)
+
+
 def run_pipeline(
     fresh: bool = True,
     fetch_mail: bool = False,
     include_live_bodies: bool = False,
     enable_cell_ocr_rescue: bool = True,
+    mails_dir: Optional[Path] = None,
+    attachments_dir: Optional[Path] = None,
+    out_dir: Optional[Path] = None,
+    rebuild_dashboard: bool = True,
 ) -> tuple[list[PaymentRecord], list[AuditEvent]]:
+    mails_dir = Path(mails_dir) if mails_dir is not None else MAILS_DIR
+    attachments_dir = Path(attachments_dir) if attachments_dir is not None else ATTACHMENTS_DIR
+    out_dir = Path(out_dir) if out_dir is not None else OUTPUTS_DIR
+
     run_ts = utc_now_iso()
     events: list[AuditEvent] = [
         AuditEvent(run_ts, "RUN_START", "ALL", "", "Starting builder payment extraction pipeline")
@@ -82,6 +112,13 @@ def run_pipeline(
             )
         )
 
+    # Safety guard: NEVER write or overwrite outputs/ when either input folder is missing or empty.
+    mail_files = sorted(mails_dir.glob("*.pdf")) if mails_dir.is_dir() else []
+    scan_files = sorted(attachments_dir.glob("*.pdf")) if attachments_dir.is_dir() else []
+    if not mail_files or not scan_files:
+        print(NO_INPUTS_MESSAGE, file=sys.stderr, flush=True)
+        raise SystemExit(1)
+
     matcher = BuilderMatcher(BUILDER_MASTER_PATH)
 
     all_records: list[PaymentRecord] = []
@@ -90,9 +127,10 @@ def run_pipeline(
     corrections: list[dict] = []
     page_images: dict[tuple[str, int], Path] = {}
 
-    # 1. Ingest & extract all 20 Gmail PDFs (+ embedded screenshots such as Test 08)
-    mail_files = sorted(MAILS_DIR.glob("*.pdf"))
-    for mp in mail_files:
+    # 1. Ingest & extract all Gmail PDFs (+ embedded screenshots such as Test 08)
+    print(f"Found {len(mail_files)} mail PDFs and {len(scan_files)} attachment PDFs. Processing...", flush=True)
+    for i, mp in enumerate(mail_files, start=1):
+        print(f"  [mail {i}/{len(mail_files)}] {mp.name}", flush=True)
         doc = load_mail(mp)
         mres = extract_from_mail(doc, matcher)
         all_records.extend(mres.records)
@@ -144,8 +182,8 @@ def run_pipeline(
 
     # 2. Rasterize, preprocess, OCR, and extract all scanned PDF attachments
     # (Auto-detects metadata from OCR headers if an attachment filename is new/unmapped!)
-    scan_files = sorted(ATTACHMENTS_DIR.glob("*.pdf"))
-    for sp in scan_files:
+    for i, sp in enumerate(scan_files, start=1):
+        print(f"  [scan {i}/{len(scan_files)}] {sp.name} (OCR 300 dpi)...", flush=True)
         pdoc = pymupdf.open(str(sp))
         n_pages = len(pdoc)
         pdoc.close()
@@ -247,16 +285,28 @@ def run_pipeline(
         )
     )
 
-    # 11. Write idempotent local CSV mirror (5 tabs) + optional Google Sheets API sync
-    tab_counts = write_local_sheets_csv(all_records, events, matcher, out_dir=OUTPUTS_DIR, fresh_state=fresh)
-    synced = sync_to_google_sheets(OUTPUTS_DIR)
+    # 11. Write idempotent local CSV mirror (5 tabs) + optional Google Sheets API sync.
+    # For --fresh, write to a temporary directory first and replace out_dir only after success.
+    if fresh:
+        out_dir.parent.mkdir(parents=True, exist_ok=True)
+        tmp_dir = Path(tempfile.mkdtemp(prefix=".outputs_tmp_", dir=str(out_dir.parent)))
+        try:
+            tab_counts = write_local_sheets_csv(all_records, events, matcher, out_dir=tmp_dir, fresh_state=True)
+            _atomic_replace_outputs(tmp_dir, out_dir)
+        finally:
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+    else:
+        tab_counts = write_local_sheets_csv(all_records, events, matcher, out_dir=out_dir, fresh_state=False)
+
+    synced = sync_to_google_sheets(out_dir) if out_dir == OUTPUTS_DIR else False
     if synced:
         events.append(AuditEvent(utc_now_iso(), "SHEETS_SYNCED", "ALL", "", "Synced all 5 tabs to Google Sheets"))
 
     # 11b. Rebuild offline HTML monitoring dashboard (`dashboard/index.html`)
-    from src.build_dashboard import build_dashboard
-    dash_path = build_dashboard(OUTPUTS_DIR)
-    print(f"Monitoring dashboard updated: {dash_path}")
+    if rebuild_dashboard and out_dir == OUTPUTS_DIR:
+        from src.build_dashboard import build_dashboard
+        dash_path = build_dashboard(out_dir)
+        print(f"Monitoring dashboard updated: {dash_path}")
 
     # 12. Print transparent per-file & per-status summary + 10 lowest-confidence review rows
     print("\n================ PIPELINE SUMMARY ================")
@@ -303,16 +353,24 @@ def run_pipeline(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Builder payment receipt extraction pipeline")
-    parser.add_argument("--fresh", action="store_true", help="Rebuild CSV tabs cleanly before writing")
+    parser.add_argument("--fresh", action="store_true", help="Rebuild CSV tabs cleanly in a temp folder before replacing outputs/")
     parser.add_argument("--fetch-mail", action="store_true", help="Fetch new emails & attachments via IMAP / Gmail API before processing")
     parser.add_argument("--include-live-bodies", action="store_true", help="Also parse fetched .txt email bodies from inputs/mails_fetched/ and inputs/gmail_live/mails/")
     parser.add_argument("--no-cell-ocr-rescue", action="store_true", help="Disable targeted OpenCV cell-level OCR rescue pass")
+    parser.add_argument("--mails-dir", type=Path, default=None, help="Override mail PDFs input directory")
+    parser.add_argument("--attachments-dir", type=Path, default=None, help="Override scanned PDFs input directory")
+    parser.add_argument("--outputs-dir", type=Path, default=None, help="Override outputs CSV directory")
+    parser.add_argument("--no-dashboard", action="store_true", help="Skip rebuilding dashboard/index.html")
     args = parser.parse_args()
     run_pipeline(
         fresh=args.fresh,
         fetch_mail=args.fetch_mail,
         include_live_bodies=args.include_live_bodies,
         enable_cell_ocr_rescue=(not args.no_cell_ocr_rescue),
+        mails_dir=args.mails_dir,
+        attachments_dir=args.attachments_dir,
+        out_dir=args.outputs_dir,
+        rebuild_dashboard=(not args.no_dashboard),
     )
 
 
