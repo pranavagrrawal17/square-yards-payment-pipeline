@@ -1,0 +1,277 @@
+timestamp,event_type,source_test,source_file,details
+2026-12-23T23:08:09+00:00,RUN_START,ALL,,Starting builder payment extraction pipeline
+2026-12-23T23:08:09+00:00,MAIL_INGESTED,TEST 01,Test 1.pdf,"Extracted 24 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:09+00:00,MAIL_INGESTED,TEST 02,Test 2.pdf,"Extracted 16 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 03,Test 3.pdf,"Extracted 20 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 04,Test 4.pdf,"Extracted 8 raw rows (imgs=0, corrections=1)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 05,Test 5.pdf,"Extracted 20 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 10,test 10.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 11,test 11.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 12,test 12.pdf,"Extracted 2 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 13,test 13.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 14,test 14.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 15,test 15.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 16,test 16.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 17,test 17.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 18,test 18.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 19,test 19.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 20,test 20.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 06,test 6.pdf,"Extracted 25 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:10+00:00,MAIL_INGESTED,TEST 07,test 7.pdf,"Extracted 21 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:11+00:00,MAIL_INGESTED,TEST 08,test 8.pdf,"Extracted 0 raw rows (imgs=1, corrections=0)"
+2026-12-23T23:08:11+00:00,MAIL_INGESTED,TEST 09,test 9 .pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:08:15+00:00,SCAN_INGESTED,TEST 19,Cheque_register.pdf,"pages=1, extracted=12, skipped=0, mean_conf=67.3"
+2026-12-23T23:08:19+00:00,SCAN_INGESTED,TEST 13,Crescent_Gulf_Dubai_Dec.pdf,"pages=1, extracted=13, skipped=0, mean_conf=94.1"
+2026-12-23T23:08:32+00:00,SCAN_INGESTED,TEST 17,Deltanova_Capital_17Dec.pdf,"pages=1, extracted=25, skipped=0, mean_conf=66.8"
+2026-12-23T23:08:40+00:00,SCAN_INGESTED,TEST 15,EASTMERE_PRINT.pdf,"pages=2, extracted=38, skipped=0, mean_conf=80.4"
+2026-12-23T23:08:44+00:00,SCAN_INGESTED,TEST 13,Eastmere_Capital_14-12-2026.pdf,"pages=1, extracted=1, skipped=0, mean_conf=21.4"
+2026-12-23T23:09:00+00:00,PAGE_SKIPPED,TEST 18,Harbourline_full_set.pdf,Harbourline_full_set.pdf#p2: blank_page
+2026-12-23T23:09:00+00:00,PAGE_SKIPPED,TEST 18,Harbourline_full_set.pdf,Harbourline_full_set.pdf#p3: terms_and_conditions_filler
+2026-12-23T23:09:00+00:00,SCAN_INGESTED,TEST 18,Harbourline_full_set.pdf,"pages=4, extracted=38, skipped=2, mean_conf=93.3"
+2026-12-23T23:09:03+00:00,SCAN_INGESTED,TEST 11,IMG_20261213_104512.pdf,"pages=1, extracted=17, skipped=0, mean_conf=73.6"
+2026-12-23T23:09:11+00:00,SCAN_INGESTED,TEST 14,Lotusfield_combined.pdf,"pages=2, extracted=39, skipped=0, mean_conf=80.7"
+2026-12-23T23:09:14+00:00,SCAN_INGESTED,TEST 09,Meridian_Capital_11-12-2026.pdf,"pages=1, extracted=22, skipped=0, mean_conf=89.6"
+2026-12-23T23:09:19+00:00,SCAN_INGESTED,TEST 12,Meridian_stmt_rescan.pdf,"pages=1, extracted=22, skipped=0, mean_conf=89.6"
+2026-12-23T23:09:26+00:00,SCAN_INGESTED,TEST 16,Payment_advices_16_Dec.pdf,"pages=2, extracted=8, skipped=0, mean_conf=94.3"
+2026-12-23T23:09:35+00:00,SCAN_INGESTED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,"pages=2, extracted=62, skipped=0, mean_conf=89.6"
+2026-12-23T23:09:43+00:00,SCAN_INGESTED,TEST 20,Silvermoor_Capital_revised.pdf,"pages=2, extracted=40, skipped=0, mean_conf=86.5"
+2026-12-23T23:09:53+00:00,SCAN_INGESTED,TEST 12,scan0042.pdf,"pages=1, extracted=14, skipped=0, mean_conf=91.1"
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Test 3.pdf (Meridian Dotcom): 4/12 row mismatches
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Test 5.pdf (Thornfield Dotcom): 12 rows reconciled
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK test 8.pdf (Quayside Capital): 15 rows reconciled
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc): 13 rows reconciled
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Deltanova_Capital_17Dec.pdf (Deltanova Capital): 3/25 row mismatches
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL EASTMERE_PRINT.pdf (Eastmere Consulting): 11/38 row mismatches
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Harbourline_full_set.pdf (Harbourline Consulting): 38 rows reconciled
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL IMG_20261213_104512.pdf (Northgate Consulting): 10/17 row mismatches
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Capital): 3/20 row mismatches
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Interiors): 2/19 row mismatches
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Meridian_stmt_rescan.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital): 62 rows reconciled
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Silvermoor_Capital_revised.pdf (Silvermoor Capital): 2/40 row mismatches
+2026-12-23T23:09:53+00:00,BALANCE_CHECK,ALL,,BALANCE_OK scan0042.pdf (Quayside Dotcom): 14 rows reconciled
+2026-12-23T23:09:55+00:00,CELL_OCR_BALANCE_RESCUED,TEST 11,IMG_20261213_104512.pdf,test11_img202_s1_011: balance 629993.05 -> 5629993.05 verified by running balance
+2026-12-23T23:09:56+00:00,CELL_OCR_RESCUED,TEST 14,Lotusfield_combined.pdf,test14_lotusf_s1_001: amt 76000.00 -> 1776000.00 (credit) verified by running balance
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Test 3.pdf (Meridian Dotcom): 4/12 row mismatches
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Test 5.pdf (Thornfield Dotcom): 12 rows reconciled
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK test 8.pdf (Quayside Capital): 15 rows reconciled
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc): 13 rows reconciled
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Deltanova_Capital_17Dec.pdf (Deltanova Capital): 3/25 row mismatches
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL EASTMERE_PRINT.pdf (Eastmere Consulting): 11/38 row mismatches
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Harbourline_full_set.pdf (Harbourline Consulting): 38 rows reconciled
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL IMG_20261213_104512.pdf (Northgate Consulting): 9/17 row mismatches
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Capital): 2/20 row mismatches
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Interiors): 2/19 row mismatches
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Meridian_stmt_rescan.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital): 62 rows reconciled
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Silvermoor_Capital_revised.pdf (Silvermoor Capital): 2/40 row mismatches
+2026-12-23T23:09:57+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK scan0042.pdf (Quayside Dotcom): 14 rows reconciled
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Test 3.pdf (Meridian Dotcom) credits: extracted=5278308.64 vs stated=1621320.00 (diff=3656988.64)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc) credits: extracted=4486478.48 vs stated=4537678.48 (diff=-51200.00)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc) debits: 303850.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Deltanova_Capital_17Dec.pdf (Deltanova Capital) credits: extracted=16012611.72 vs stated=15789591.72 (diff=223020.00)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Deltanova_Capital_17Dec.pdf (Deltanova Capital) debits: extracted=693840.00 vs stated=1466740.00 (diff=-772900.00)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH EASTMERE_PRINT.pdf (Eastmere Consulting) credits: extracted=28773346.82 vs stated=20724950.67 (diff=8048396.15)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK EASTMERE_PRINT.pdf (Eastmere Consulting) debits: 1222480.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Harbourline_full_set.pdf (Harbourline Consulting) credits: 19983390.07
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Harbourline_full_set.pdf (Harbourline Consulting) debits: 1400070.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH IMG_20261213_104512.pdf (Northgate Consulting) credits: extracted=3681693.05 vs stated=9770881.20 (diff=-6089188.15)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH IMG_20261213_104512.pdf (Northgate Consulting) debits: extracted=3887640.15 vs stated=386450.00 (diff=3501190.15)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Lotusfield_combined.pdf (Lotusfield Capital) credits: 7176230.69
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Lotusfield_combined.pdf (Lotusfield Capital) debits: 855500.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Lotusfield_combined.pdf (Lotusfield Interiors) credits: extracted=12231586.21 vs stated=10074586.21 (diff=2157000.00)
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Lotusfield_combined.pdf (Lotusfield Interiors) debits: 989430.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital) credits: 8763413.13
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital) debits: 571710.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_stmt_rescan.pdf (Meridian Capital) credits: 8763413.13
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_stmt_rescan.pdf (Meridian Capital) debits: 571710.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital) credits: 43766156.53
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital) debits: 2541720.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_revised.pdf (Silvermoor Capital) credits: 25324747.40
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_revised.pdf (Silvermoor Capital) debits: 1101910.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK scan0042.pdf (Quayside Dotcom) credits: 6591330.00
+2026-12-23T23:09:57+00:00,TOTAL_CHECK,ALL,,TOTAL_OK scan0042.pdf (Quayside Dotcom) debits: 482030.00
+2026-12-23T23:09:57+00:00,CORRECTION_APPLIED,TEST 04,Test 4.pdf,Ref FAST7652373: SGD 621488.34 -> 621578.34 (expected old=621488.34)
+2026-12-23T23:09:57+00:00,REVERSAL_LINKED,TEST 20,Silvermoor_Capital_revised.pdf,Credit PLMVN62026121910485 (247000.00 on 2026-12-19) reversed by TEST 20 on 2026-12-20
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 760405424685 (486160.00) superseded by TEST 09 (486160.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref NGTBN62026121029744 (463740.00) superseded by TEST 09 (463740.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 713936055049 (30680.00) superseded by TEST 09 (30680.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref PLMVN62026121043338 (35255.42) superseded by TEST 09 (35255.42)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref CMS8771099644 (1611198.00) superseded by TEST 09 (1611198.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 072056832660 (368160.00) superseded by TEST 09 (368160.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref LTSFN62026121016480 (364620.00) superseded by TEST 09 (364620.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref HBLBN62026121033962 (2166000.00) superseded by TEST 09 (2166000.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref QUAYN62026121053971 (1828000.00) superseded by TEST 09 (1828000.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 047967252189 (428930.00) superseded by TEST 09 (428930.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 831294715029 (328617.87) superseded by TEST 09 (328617.87)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref LTSFN62026121165798 (249000.00) superseded by TEST 09 (249000.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref CMS6345260645 (65490.00) superseded by TEST 09 (65490.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED_AMOUNT_CORRECTED,TEST 12,Meridian_stmt_rescan.pdf,Ref CMS6345260645 (11800.00) superseded by TEST 09 (65490.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref ESTMN62026121159460 (148308.01) superseded by TEST 09 (148308.01)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref PLMVN62026121158450 (148308.01) superseded by TEST 09 (148308.01)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref ESTMN62026121022515 (1680000.00) superseded by TEST 20 (1680000.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref NGTBN62026121069676 (1612000.00) superseded by TEST 20 (1612000.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref CMS3768917760 (1135917.97) superseded by TEST 20 (1135917.97)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref SLVMN62026121131782 (62540.00) superseded by TEST 20 (62540.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED_AMOUNT_CORRECTED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref CMS4431736751 (1933000.00) superseded by TEST 20 (1942000.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 056517 (1803950.37) superseded by TEST 20 (1803950.37)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 120266279736 (257830.00) superseded by TEST 20 (257830.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 198409937974 (349870.00) superseded by TEST 20 (349870.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 900471848078 (271642.69) superseded by TEST 20 (271642.69)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 439744025219 (1435000.00) superseded by TEST 20 (1435000.00)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref DLTNN62026121261375 (560380.51) superseded by TEST 20 (560380.51)
+2026-12-23T23:09:57+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref CMS7916226249 (1141912.53) superseded by TEST 20 (1141912.53)
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 940557616987 (1216000.00 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref STNCN62026120146978 (2031000.00 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 981967273177 (1099848.11 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref CMS8766344002 (192930.00 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref SLVMN62026120147787 (1529685.98 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 457178472671 (157000.00 on 2026-12-02) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref PLMVR52026120227010 (712692.74 on 2026-12-02) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 331908452059 (171578.59 on 2026-12-02) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref MERBN62026120773608 (450000.00 on 2026-12-07) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref DLTNR52026120624385 (1250000.00 on 2026-12-06) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref QUAYR52026120795982 (10200000.00 on 2026-12-07) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref LTSFN62026120739182 (375000.00 on 2026-12-07) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:09:57+00:00,DUPLICATE_REMOVED,TEST 06,test 6.pdf,Ref NGTBN62026120886210 (96760.00 on 2026-12-08) deduped against TEST 06:test 6.pdf
+2026-12-23T23:10:13+00:00,RUN_SUMMARY,ALL,,"mails=20, scans=14, total_rows=502, accepted=229, review=107, rejected=166"
+2026-12-23T23:10:14+00:00,RUN_START,ALL,,Starting builder payment extraction pipeline
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 01,Test 1.pdf,"Extracted 24 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 02,Test 2.pdf,"Extracted 16 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 03,Test 3.pdf,"Extracted 20 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 04,Test 4.pdf,"Extracted 8 raw rows (imgs=0, corrections=1)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 05,Test 5.pdf,"Extracted 20 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 10,test 10.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 11,test 11.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 12,test 12.pdf,"Extracted 2 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 13,test 13.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 14,test 14.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 15,test 15.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 16,test 16.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 17,test 17.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 18,test 18.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 19,test 19.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 20,test 20.pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 06,test 6.pdf,"Extracted 25 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:14+00:00,MAIL_INGESTED,TEST 07,test 7.pdf,"Extracted 21 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:15+00:00,MAIL_INGESTED,TEST 08,test 8.pdf,"Extracted 0 raw rows (imgs=1, corrections=0)"
+2026-12-23T23:10:15+00:00,MAIL_INGESTED,TEST 09,test 9 .pdf,"Extracted 0 raw rows (imgs=0, corrections=0)"
+2026-12-23T23:10:19+00:00,SCAN_INGESTED,TEST 19,Cheque_register.pdf,"pages=1, extracted=12, skipped=0, mean_conf=67.3"
+2026-12-23T23:10:23+00:00,SCAN_INGESTED,TEST 13,Crescent_Gulf_Dubai_Dec.pdf,"pages=1, extracted=13, skipped=0, mean_conf=94.1"
+2026-12-23T23:10:36+00:00,SCAN_INGESTED,TEST 17,Deltanova_Capital_17Dec.pdf,"pages=1, extracted=25, skipped=0, mean_conf=66.8"
+2026-12-23T23:10:44+00:00,SCAN_INGESTED,TEST 15,EASTMERE_PRINT.pdf,"pages=2, extracted=38, skipped=0, mean_conf=80.4"
+2026-12-23T23:10:49+00:00,SCAN_INGESTED,TEST 13,Eastmere_Capital_14-12-2026.pdf,"pages=1, extracted=1, skipped=0, mean_conf=21.4"
+2026-12-23T23:11:05+00:00,PAGE_SKIPPED,TEST 18,Harbourline_full_set.pdf,Harbourline_full_set.pdf#p2: blank_page
+2026-12-23T23:11:05+00:00,PAGE_SKIPPED,TEST 18,Harbourline_full_set.pdf,Harbourline_full_set.pdf#p3: terms_and_conditions_filler
+2026-12-23T23:11:05+00:00,SCAN_INGESTED,TEST 18,Harbourline_full_set.pdf,"pages=4, extracted=38, skipped=2, mean_conf=93.3"
+2026-12-23T23:11:08+00:00,SCAN_INGESTED,TEST 11,IMG_20261213_104512.pdf,"pages=1, extracted=17, skipped=0, mean_conf=73.6"
+2026-12-23T23:11:15+00:00,SCAN_INGESTED,TEST 14,Lotusfield_combined.pdf,"pages=2, extracted=39, skipped=0, mean_conf=80.7"
+2026-12-23T23:11:18+00:00,SCAN_INGESTED,TEST 09,Meridian_Capital_11-12-2026.pdf,"pages=1, extracted=22, skipped=0, mean_conf=89.6"
+2026-12-23T23:11:23+00:00,SCAN_INGESTED,TEST 12,Meridian_stmt_rescan.pdf,"pages=1, extracted=22, skipped=0, mean_conf=89.6"
+2026-12-23T23:11:29+00:00,SCAN_INGESTED,TEST 16,Payment_advices_16_Dec.pdf,"pages=2, extracted=8, skipped=0, mean_conf=94.3"
+2026-12-23T23:11:37+00:00,SCAN_INGESTED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,"pages=2, extracted=62, skipped=0, mean_conf=89.6"
+2026-12-23T23:11:45+00:00,SCAN_INGESTED,TEST 20,Silvermoor_Capital_revised.pdf,"pages=2, extracted=40, skipped=0, mean_conf=86.5"
+2026-12-23T23:11:54+00:00,SCAN_INGESTED,TEST 12,scan0042.pdf,"pages=1, extracted=14, skipped=0, mean_conf=91.1"
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Test 3.pdf (Meridian Dotcom): 4/12 row mismatches
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Test 5.pdf (Thornfield Dotcom): 12 rows reconciled
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK test 8.pdf (Quayside Capital): 15 rows reconciled
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc): 13 rows reconciled
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Deltanova_Capital_17Dec.pdf (Deltanova Capital): 3/25 row mismatches
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL EASTMERE_PRINT.pdf (Eastmere Consulting): 11/38 row mismatches
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Harbourline_full_set.pdf (Harbourline Consulting): 38 rows reconciled
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL IMG_20261213_104512.pdf (Northgate Consulting): 10/17 row mismatches
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Capital): 3/20 row mismatches
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Interiors): 2/19 row mismatches
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Meridian_stmt_rescan.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital): 62 rows reconciled
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_FAIL Silvermoor_Capital_revised.pdf (Silvermoor Capital): 2/40 row mismatches
+2026-12-23T23:11:54+00:00,BALANCE_CHECK,ALL,,BALANCE_OK scan0042.pdf (Quayside Dotcom): 14 rows reconciled
+2026-12-23T23:11:56+00:00,CELL_OCR_BALANCE_RESCUED,TEST 11,IMG_20261213_104512.pdf,test11_img202_s1_011: balance 629993.05 -> 5629993.05 verified by running balance
+2026-12-23T23:11:57+00:00,CELL_OCR_RESCUED,TEST 14,Lotusfield_combined.pdf,test14_lotusf_s1_001: amt 76000.00 -> 1776000.00 (credit) verified by running balance
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Test 3.pdf (Meridian Dotcom): 4/12 row mismatches
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Test 5.pdf (Thornfield Dotcom): 12 rows reconciled
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK test 8.pdf (Quayside Capital): 15 rows reconciled
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc): 13 rows reconciled
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Deltanova_Capital_17Dec.pdf (Deltanova Capital): 3/25 row mismatches
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL EASTMERE_PRINT.pdf (Eastmere Consulting): 11/38 row mismatches
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Harbourline_full_set.pdf (Harbourline Consulting): 38 rows reconciled
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL IMG_20261213_104512.pdf (Northgate Consulting): 9/17 row mismatches
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Capital): 2/20 row mismatches
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Lotusfield_combined.pdf (Lotusfield Interiors): 2/19 row mismatches
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Meridian_stmt_rescan.pdf (Meridian Capital): 22 rows reconciled
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital): 62 rows reconciled
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_FAIL Silvermoor_Capital_revised.pdf (Silvermoor Capital): 2/40 row mismatches
+2026-12-23T23:11:59+00:00,BALANCE_RECHECK,ALL,,BALANCE_OK scan0042.pdf (Quayside Dotcom): 14 rows reconciled
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Test 3.pdf (Meridian Dotcom) credits: extracted=5278308.64 vs stated=1621320.00 (diff=3656988.64)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc) credits: extracted=4486478.48 vs stated=4537678.48 (diff=-51200.00)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Crescent_Gulf_Dubai_Dec.pdf (Crescent Llc) debits: 303850.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Deltanova_Capital_17Dec.pdf (Deltanova Capital) credits: extracted=16012611.72 vs stated=15789591.72 (diff=223020.00)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Deltanova_Capital_17Dec.pdf (Deltanova Capital) debits: extracted=693840.00 vs stated=1466740.00 (diff=-772900.00)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH EASTMERE_PRINT.pdf (Eastmere Consulting) credits: extracted=28773346.82 vs stated=20724950.67 (diff=8048396.15)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK EASTMERE_PRINT.pdf (Eastmere Consulting) debits: 1222480.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Harbourline_full_set.pdf (Harbourline Consulting) credits: 19983390.07
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Harbourline_full_set.pdf (Harbourline Consulting) debits: 1400070.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH IMG_20261213_104512.pdf (Northgate Consulting) credits: extracted=3681693.05 vs stated=9770881.20 (diff=-6089188.15)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH IMG_20261213_104512.pdf (Northgate Consulting) debits: extracted=3887640.15 vs stated=386450.00 (diff=3501190.15)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Lotusfield_combined.pdf (Lotusfield Capital) credits: 7176230.69
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Lotusfield_combined.pdf (Lotusfield Capital) debits: 855500.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_MISMATCH Lotusfield_combined.pdf (Lotusfield Interiors) credits: extracted=12231586.21 vs stated=10074586.21 (diff=2157000.00)
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Lotusfield_combined.pdf (Lotusfield Interiors) debits: 989430.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital) credits: 8763413.13
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_Capital_11-12-2026.pdf (Meridian Capital) debits: 571710.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_stmt_rescan.pdf (Meridian Capital) credits: 8763413.13
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Meridian_stmt_rescan.pdf (Meridian Capital) debits: 571710.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital) credits: 43766156.53
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_06-12Dec.pdf (Silvermoor Capital) debits: 2541720.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_revised.pdf (Silvermoor Capital) credits: 25324747.40
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK Silvermoor_Capital_revised.pdf (Silvermoor Capital) debits: 1101910.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK scan0042.pdf (Quayside Dotcom) credits: 6591330.00
+2026-12-23T23:11:59+00:00,TOTAL_CHECK,ALL,,TOTAL_OK scan0042.pdf (Quayside Dotcom) debits: 482030.00
+2026-12-23T23:11:59+00:00,CORRECTION_APPLIED,TEST 04,Test 4.pdf,Ref FAST7652373: SGD 621488.34 -> 621578.34 (expected old=621488.34)
+2026-12-23T23:11:59+00:00,REVERSAL_LINKED,TEST 20,Silvermoor_Capital_revised.pdf,Credit PLMVN62026121910485 (247000.00 on 2026-12-19) reversed by TEST 20 on 2026-12-20
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 760405424685 (486160.00) superseded by TEST 09 (486160.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref NGTBN62026121029744 (463740.00) superseded by TEST 09 (463740.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 713936055049 (30680.00) superseded by TEST 09 (30680.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref PLMVN62026121043338 (35255.42) superseded by TEST 09 (35255.42)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref CMS8771099644 (1611198.00) superseded by TEST 09 (1611198.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 072056832660 (368160.00) superseded by TEST 09 (368160.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref LTSFN62026121016480 (364620.00) superseded by TEST 09 (364620.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref HBLBN62026121033962 (2166000.00) superseded by TEST 09 (2166000.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref QUAYN62026121053971 (1828000.00) superseded by TEST 09 (1828000.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 047967252189 (428930.00) superseded by TEST 09 (428930.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref 831294715029 (328617.87) superseded by TEST 09 (328617.87)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref LTSFN62026121165798 (249000.00) superseded by TEST 09 (249000.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref CMS6345260645 (65490.00) superseded by TEST 09 (65490.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED_AMOUNT_CORRECTED,TEST 12,Meridian_stmt_rescan.pdf,Ref CMS6345260645 (11800.00) superseded by TEST 09 (65490.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref ESTMN62026121159460 (148308.01) superseded by TEST 09 (148308.01)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 12,Meridian_stmt_rescan.pdf,Ref PLMVN62026121158450 (148308.01) superseded by TEST 09 (148308.01)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref ESTMN62026121022515 (1680000.00) superseded by TEST 20 (1680000.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref NGTBN62026121069676 (1612000.00) superseded by TEST 20 (1612000.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref CMS3768917760 (1135917.97) superseded by TEST 20 (1135917.97)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref SLVMN62026121131782 (62540.00) superseded by TEST 20 (62540.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED_AMOUNT_CORRECTED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref CMS4431736751 (1933000.00) superseded by TEST 20 (1942000.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 056517 (1803950.37) superseded by TEST 20 (1803950.37)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 120266279736 (257830.00) superseded by TEST 20 (257830.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 198409937974 (349870.00) superseded by TEST 20 (349870.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 900471848078 (271642.69) superseded by TEST 20 (271642.69)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref 439744025219 (1435000.00) superseded by TEST 20 (1435000.00)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref DLTNN62026121261375 (560380.51) superseded by TEST 20 (560380.51)
+2026-12-23T23:11:59+00:00,SUPERSEDED,TEST 10,Silvermoor_Capital_06-12Dec.pdf,Ref CMS7916226249 (1141912.53) superseded by TEST 20 (1141912.53)
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 940557616987 (1216000.00 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref STNCN62026120146978 (2031000.00 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 981967273177 (1099848.11 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref CMS8766344002 (192930.00 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref SLVMN62026120147787 (1529685.98 on 2026-12-01) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 457178472671 (157000.00 on 2026-12-02) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref PLMVR52026120227010 (712692.74 on 2026-12-02) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 05,Test 5.pdf,Ref 331908452059 (171578.59 on 2026-12-02) deduped against TEST 01:Test 1.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref MERBN62026120773608 (450000.00 on 2026-12-07) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref DLTNR52026120624385 (1250000.00 on 2026-12-06) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref QUAYR52026120795982 (10200000.00 on 2026-12-07) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 04,Test 4.pdf,Ref LTSFN62026120739182 (375000.00 on 2026-12-07) deduped against TEST 10:Silvermoor_Capital_06-12Dec.pdf
+2026-12-23T23:11:59+00:00,DUPLICATE_REMOVED,TEST 06,test 6.pdf,Ref NGTBN62026120886210 (96760.00 on 2026-12-08) deduped against TEST 06:test 6.pdf
+2026-12-23T23:12:15+00:00,RUN_SUMMARY,ALL,,"mails=20, scans=14, total_rows=502, accepted=229, review=107, rejected=166"

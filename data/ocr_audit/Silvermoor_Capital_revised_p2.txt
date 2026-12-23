@@ -1,0 +1,31 @@
+SILVERMOOR BANK                                           SAMPLE, NOT A REAL BANK
+ Date          Narration                                                        Chq./Ref.No.                       Value Dt Withdrawal Amt. Deposit Amt.  Closing Balance |
+oe. RNTEUMROSMMLE ee
+YARDS-NGTBR52026122093322
+
+20/12/26      UPI/159172404933/MEERA T SAMPLE/PAYMENT           159172404933                        20/12/26                                      15,500.00       2,93,02,041.04
+
+20/12/26      NEFT-ESTMN62026122085696-GREENMESA              ESTMN62026122085696          20/12/26                                7,93,024.76      3,00,95,065.80
+PROJECTS LLP-UNIT BOOKING FEE
+
+20/12/26      NEFT INWARD STNCN62026122019198 YASHMORA = STNCN62026122019198          20/12/26                                  1,44,000.00      3,02,39,065.80
+HABITAT PRIV
+
+20/12/26      INF/INFT/098647894018/RUVELLE DEVELOPERS         098647894018                      20/12/26                                3,55,000.00      3,05,94,065.80
+LTD/INV 891
+
+20/12/26      BY CLG 079955 VAISHORA PROJECTS LLP                 079955                                20/12/26                                  2,77,890.00      3,08,71,955.80
+
+20/12/26      REVERSAL PLMVN62026121910485 LUMIVARA            PLMVN62026121910485          20/12/26             2,47,000.00                           3,06,24,955.80
+
+Debit count                          6
+
+Debit total                            11,01,910.00
+
+Credit count                      34
+
+Credit total                        2,53,24, 747.40
+
+Closing balance              3,06,24,955.80
+
+Page 2 Invented data for a practice project

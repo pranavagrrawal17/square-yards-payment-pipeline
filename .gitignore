@@ -1,0 +1,29 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Credentials & local tokens (NEVER commit!)
+*.json
+service_account*.json
+gmail_token.json
+oauth_client*.json
+.env
+.env.*
+
+# Raw input PDFs, mails, and extracted source images (excluded from public repo)
+sq/
+abc/
+inputs/
+data/extracted_images/
+data/mail_audit/
+data/gmail_live_manifest.json
+
+# Large intermediate rendered images (keep ocr_audit, review_crops, outputs, dashboard)
+data/rendered_pages/
+data/rendered_previews/
+data/raw_inspect/
+data/gmail_live_state.json
+data/processed_messages.json

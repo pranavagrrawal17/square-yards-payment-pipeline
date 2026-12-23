@@ -1,0 +1,25 @@
+‘Date —_—~Paarticulars               ites                eee            Chq/ Ref No                        Debit. = Credit. «=—Balance.
+15-12-2026    - | NEFT INWARD PLMVN62026121520229 PRAVELLA INFRA LLP PLMVN62026121520229     Bese       | 40,67,792.08    77,28,071.41
+15-12-2026       BY CLG 078154 KALYSTRA ESTATES PRIVATE LIMITED            078154                                                     79,624.80 78,07,696.21
+15-12-2026      BY CLG 003778 MEGHVANTA ESTATES PRIVATE LIMITED         003778                                                  2,43,000.00     80,50,696.21
+15-12-2026      OFFICE RENT DEC26 CHG392710                                     CHG392710                         4,00,610.00                        76,50,086.21
+15-12-2026      CMS/CMS468350406 1/BLUEQUARRY INFRATECH LLP            CMS4683504061                                    2,08,860.00     78,58,946.21
+15-12-2026       RTGS CR-DLTN0000400-TARANGELLE LIFESPACES                 PLMVR52026121586303                               14,46,000.00 93,04,946.21
+LIMITED-SAMPLE YARDS-PLMVR52026121586303
+
+15-12-2026       CMS/CMS1059813417/VELMORA ESTATES PVT LTD                  CMS1059813417                                           1,36,290.00      94,41,236.21
+
+15-12-2026       RTGS CR-DLTN0000739-TULVANA REALTY PVT LTD-SAMPLE = PLMVR52026121524932                                    46,020.00 94,87,256.21
+YARDS-PLMVR52026121524932
+
+Debit count                          4
+
+Debit total                            9,89,430.00
+
+Credit count                    16
+
+Credit total                           1,00,74,586.21
+
+Closing balance             94,87,256.21
+
+Page 2 Invented data for a practice project.

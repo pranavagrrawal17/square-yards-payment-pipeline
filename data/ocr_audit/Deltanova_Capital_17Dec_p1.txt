@@ -1,0 +1,47 @@
+Account name                  SAMPLE YARDS CAPITAL
+Account number                XXXXXXXX0000 (sample)
+Statement period              16/12/2026 to 17/12/2026
+Currency                           INR
+Opening balance              51,20,000.00
+16/12/2026 | NEFT-LTSFN62026121622527-BELLOMIRA DEVELOPERS                | LTSFN62026121622527          | 16,94,000.00/c | — 68,14,000.00 |
+|                        | LTD-FINAL BILL                         |        |                         |
+16/12/2026         NEFT-HBLBN62026121664495-TULVANA REALTY PVT                     /HBLBN62026121664495 | —«4,63,150.00'C__ | —72,77,150.00 |
+                        | LTD-MILESTONE 2                                                                      |                                           |                         eed                         |
+| 16/12/2026       | NSFPATSEN STEPTOE QUARRY INFRATECH LLP-INV | LTSFN62026121649303         | 14,66,000.00 | c    |      87,43,150.00
+|                                       |                       |
+|16/12/2026 | NEFT CHARGES INCL GST ACH283266                                            | ACH283266                           | 2,71,990.00/D | —84,71,160.00 |
+16/12/2026 UPI/737911235217/RAVISH K SAMPLE/PAYMENT                         | 737911235217                    |          27,500.00'C | 84,98,660.00
+ 16/12/2026 _ BY CLG 049158 JADEVALE PROJECTS LLP                             049158                          | _2,38,950.00/'C | 87,37,610.00 |
+(16/12/2026 | COURIER CHARGES SAMPLE POST VND589375                         | VND589375                      “op 2,78,580.00 D | _84,62,080.00
+ 16/12/2026       | RTGS CR-STNC0000143-VELMORA INTERIORS LLP-SAMPLE        | ESTMR52026121674071      i       4,83,210.00}C | 89,45,290.00
+YARDS-ESTMR52026121674071                                               |                                                               eae                       |
+| 16/12/2026 | CMS/CMS3114042361/SAROVANTA PROMOTERS AND BUILDERS | CMS3114042361               +    41,890.00 C | —_89,87,180.00_
+16/12/2026 _| IMPS-715328279474-HARVANTA PROMOTERS AND                        715323279474                      | 12,63,000.00/C | 1,02,50,180.00 |
+| BUILDERS-MILESTONE 2                                                             |                                           |                         pees at                         |
+16/12/2026 BY CLG 046297 ZENKORA ESTATES PRIVATE LIMITED                | 046297                           | 17,82,000.00/C | 1,20,32,180.00 |
+16/12/2026        | INF/INFT/861508617214/KALYSTRA ESTATES PRIVATE                    861508617214                       | 4,09,460.00/¢ | 1,24,41,640.00
+LIMITED/INV 765                                                                         |                                           |                         ae                         |
+ 17/12/2026     | INF/INFT/092112591389/KESTOVAR FINANCE LIMITED/INV. 152 P ; | 092112591389 _              | 4,55,480.00/C | 1,28,97,120.00 |
+(17/12/2026 | SAMPLE INSURANCE PREMIUM ACH583488                                | ACH583488                         |          40,710.00/D | 1,28,56,410.00 |
+| 17/12/2026       | IMPS-995702119749-ARAVELLE ESTATES PRIVATE LIMITED-FINAL  | 995702119749                   | 14,09,000.00, ¢ | 1,42,65,410.00
+BILL                                                                                  |                       |
+/17/12/2026 | TDS PAYMENT CHALLAN 280 ACHSS56589               | ACHS55658                       | 2,83,640.00/D | 1,40,31,770.00 |
+| 17/12/2026 | VENDOR PAYMENT SAMPLE CLOUD HOSTING ACH554869_           | ACH554869                         | 2,23,020.00/D | 1,38,08,750.00 |
+17/12/2026        | RTGS CR-SLVM0000139-JORVANTA HABITAT PRIVATE                   "ESTMRS52026121775531 = 3,04,440.00/C | 1,41,13,190.00 |
+LIMITED-SAMPLE YARDS-ESTMR52026121775531                       |                                       |                       eee                       |
+ 17/12/2026 __| CMS/CMS9861211316/VELMORA ESTATES PVT LTD                     | cMs9861211316                  | 14,97,047.46/C | 1,56,10,237.46 |
+| 17/12/2026 | COURIER CHARGES SAMPLE POST CHG998138                        | CHG998138                      | 3,46,920.00'D | _1,52,63,317.46 |
+|17/12/2026 _ INF/INFT/064050116598/VAISHORA PROJECTS LLP/INV 346            | 064050116598                     ___ 8,09,000.00'C | 1,60,72,317.46_
+ 17/12/2026 __| CMSICMS5025925654/BELLOMIRA DEVELOPERS LTD                    | cms5025925654                   | 5,00,910.00/C | 1,65,73,227.46 |
+17/12/2026 __ INF/INFT/633558835105/TULVANA REALTY PVT LTDIINV 427             | 633558835105                       | 13,26,000.00 C | _1,78,99,227.46
+17/12/2026 | INTEREST CREDIT FOR THE PERIOD NOV26                             | INT233256                         |           4,494.26 C | 1,79,03,721.72
+ 17/12/2026 CMS/CMS2717438487/SILVERTERN REALCON PV                     /CMS2717438487               | 3,68,000.00/C | 1,82,71,721.72 |
+17/12/2026 _ INF/INFT/609730216526/DRIVANTA HOMES PVT LTD/INV 633           | 609730216526                     | 11,08,000.00/C | 1,93,79,721.72 |
+17/12/2026 | ELECTRICITY BILL SAMPLE POWER ACH800243                         | ACH800243                        |          74,930.00/D | 1,93,04,791.72 |
+ 17/12/2026        INF/INFT/043293489927/STONEWICK CONSTRUCTIONS LTD/INV 043293489927                     1,38,060.00/C | _1,94,42,851.72 |
+Debit count                         rd
+Debit total                                   14,66,740.00
+Credit count                      21
+Credit total                           1,57,89,591.72
+Closing balance              1,94,42,851.72
+Page 1 Invented data for a practice project.

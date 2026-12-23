@@ -1,0 +1,60 @@
+NORTHGATE BANK                                             SAMPLE, NOT A REAL BANK
+
+Account name                  SAMPLE YARDS CONSULTING
+
+Account number               XXXXXXXX0000 (sample)
+
+Statement period             12 Dec 26 to 13 Dec 26
+
+Currency                            INR
+
+Opening balance               8,12,400.00
+
+Date                 Particulars                                                                               Chq/ Ref No                                      Debit              Credit            Balance
+
+12 Dec 26         RTGS CR-LTSF0000494-VELMORA INTERIORS LLP-SAMPLE          NGTBR52026121268399          9.-74.350.00 _10,86,750.00
+YARDS-NGTBR52026121268399
+
+12 Dec 26         BY CLG 210481 SHAURIKA REALTY PVT LTD                             210481                                                       2,04,438.26  12,91,188.26
+
+12 Dec 26         INF/INFT/300502977574/ORIVANTA LIFESPACES LIMITEDANV 618 300502977574                                                15,51,864.79  28,43,053.05
+
+12 Dec 26         GST PAYMENT CHALLAN NOV26 VND310810                             VND310810                               82,010.00                           27,61,043.05
+
+12 Dec 26         NEFT-PLMVN62026121254771-TULVANA REALTY PVT LTD-INV 214 PLMVN62026121254771                                   8,60,000.00  36,21,043.05
+
+12 Dec 26         IMPS-720453316188-REDFERN LAND HOLDINGS                        720453316188                                              6,74,000.00  42,95,043.05
+LLP-BROKERAGE NOV26
+
+12 Dec 26         SALARY TRANSFER BATCH SAL337600                                 SAL337600                        99,120.00                     -— 41,95,923.05 |
+
+12 Dec 26          NEFT-PLMVN62026121261205-SAROVANTA PROMOTERS AND — PLMVN62026121261205                                     3,85,270.00 45,81,193.05
+BUILDERS-MILESTONE 2
+
+12 Dec 26         BY CLG 050701 KESTOVAR HOUSING FINANCE LTD                    050701                                               . SHeCKES 55,59,193.05
+
+13 Dec 26         NEFT INWARD NGTBN62026121326524 ULVARA HOMES PVT LTD |NGTBN62026121326524                                      6,120.00     58,35,313.05.
+
+13 Dec 26         VENDOR PAYMENT SAMPLE CLOUD HOSTING VND146203           VND146203                             2,05,320.00                    |  §6,29,993.05
+
+13 Dec 26         BY CLG 063392 SHAURIKA REALTY PVT LTD                             063392                              .                   ~ 10,20,000.00  Serer
+
+13 Dec 26          NEFT-HBLBN62026121394924-VELMORA ESTATES PVT                 HBLBN62026121394924                29,500.00 sated  Banh
+LTD-MILESTONE 2
+
+13 Dec 26          RTGS CR-MERB0000908-KALYSTRA ESTATES PRIV-SAMPLE          SLVMR52026121357721                    | 16,67,243.72 | 83,46,736.77          i
+YARDS-SLVMR52026121357721
+
+13 Dec 26        BY CLG 799961 VELMORA INTERIORS LLP                             799961                | 474,596.43 ” g9,21,331.20  =  oes
+
+13 Dec 26         UP1/530955211116/GOPAL V SAMPLE/PAYMENT                           530955211116                       fous        ;  8  n  3650000 98,97,881.20  s nS =
+
+13 Dec 26         INF/INFT/672161121168/INDRAVELLE BUILDCON L/INV 371            672161121168      . :   “tect ~ 13,59,000.00 | 1,01,96,891.20  oF ae
+
+Debit total                          3,86,450.00                                                                                                                                         ae ee
+
+Credit count                       14                                                                                                                                           eee ee
+
+Credit total                        97,70,881.20                                                                                                                 ae es
+
+Closing balance            1,01,96,831.20                                                                            ae Pe oc

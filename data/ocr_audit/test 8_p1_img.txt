@@ -1,0 +1,36 @@
+QUAYSIDE BANK                                                SAMPLE, NOT A REAL BANK
+Date                Particulars                                                                              Ref No                                          Debit            Credit          Balance
+10/12/2026        NEFT CHARGES INCL GST CHG929923                                         CHG929923                            3,08,570.00                          8,95,930.00
+10/12/2026        RTGS CR-NGTB0000476-BRINDAVELLE INFRA LLP-SAMPLE               DLTNRS2026121072718                                   7,99,000.00 16,94,930.00
+YARDS-DLTNR52026121072718
+
+10/12/2026        CMS/CMS9914706755/VELMORA INTERIORS LLP                             CMS9914706755                                           2,70,124.36     19,65,054.36
+
+10/12/2026        NEFT-PLMVN62026121063516-ULVARA HOMES PVT LTD-OCT26          PLMVN62026121063516                               13,06,000.00     32,71,054.36
+PAYOUT
+
+10/12/2026         RTGS CR-NGTB0000241-ILMORA HOMES PVT LTD-SAMPLE                 LTSFR52026121097348                                    21,42,000.00 54,13,054.36
+YARDS-LTSFR52026121097348
+
+10/12/2026        BY CLG 643662 VAISHORA PROJECTS LLP                                       643662                                                          4,20,080.00     58,33,134.36
+
+10/12/2026       VENDOR PAYMENT SAMPLE CLOUD HOSTING VND920824               VND920824                           3,82,910.00                       54,50,224.36
+
+10/12/2026         RTGS CR-MERB0000491-JORVANTA HABITAT PRIVATE                         STNCR52026121037095                                      1,84,670.00      56,34,894.36
+LIMITED-SAMPLE YARDS-STNCR52026121037095
+
+10/12/2026        CMS/CMS7041517801/ORIVANTA LIFESPACES LIMITED                     CMS7041517801                                         21,53,000.00     77,87 ,894.36
+
+10/12/2026        RTGS CR-SLVM0000760-PRAVELLA INFRA LLP-SAMPLE                    LTSFR52026121026956                                  3,84,680.00 81,72,574.36
+YARDS-LTSFR52026121026956
+
+10/12/2026        CASH DEPOSIT BRANCH 7599 CDP760821                                     CDP760821                                                    23,000.00     81,95,574.36
+
+10/12/2026         INF/INFT/700223869695/LUMIVARA DEVELOPERS LTD/INV 309             700223869695                                                3,26,270.00     85,21,844.36
+
+10/12/2026        GST PAYMENT CHALLAN NOV26 CHG465501                                  CHG465501                             2,20,070.00                         83,01,774.36
+
+10/12/2026       NEFT INWARD SLVMN62026121071711 HALCYRA PROJECTS LLP       SLVMN62026121071711                                2,36,000.00     85,37,774.36
+
+10/12/2026        RTGS CR-MERBO000708-KALYSTRA ESTATES PRIVATE                      LTSFR52026121016585                                   11,26,000.00     96,63,774.36
+LIMITED-SAMPLE YARDS-LTSFR52026121016585

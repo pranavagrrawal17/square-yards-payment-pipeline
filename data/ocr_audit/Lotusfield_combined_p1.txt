@@ -1,0 +1,57 @@
+Statement type                 COMBINED STATEMENT, 2 ACCOUNTS
+Period                            14-12-2026 to 15-12-2026
+ACCOUNT 1                     SAMPLE YARDS CAPITAL
+Opening balance              15,30,000.00
+| Date —_—~Particulars          :           2       Reet            chq! RefNo                :              Debit           "credit           Balance |
+14.12.2026 NEFT-STNCN62026121432223-ULVARA HOMES PVT LTD-FINAL |STNCN62026121432223 © =———=S=—«AT, 76,000.00 _33,06,000.00
+BILL
+14-12-2026       INF/INFT/543442531201/VAISHORA PROJECTS LLP/INV 819        543442531201                                                2,60,780.00      35,66,780.00
+14-12-2026        TDS PAYMENT CHALLAN 280 ACH943214                                   ACH943214                                1,93,520.00                              33,73,260.00
+14-12-2026       GST PAYMENT CHALLAN NOV26 ACH382328                            ACH382328                              2,96,770.00                            30,76,490.00
+14-12-2026      INF/INFT/082228498073/MEGHVANTA ESTATES PRI/INV 118       082228498073                                        3,09,750.00  33,86,240.00
+14-12-2026       INF/INFT/003590855479/ULVARA HOMES PVT LTD/INV 145         003590855479                                           14,54,339.27     48,40,579.27
+14-12-2026        NEFT CHARGES INCL GST SAL433839                                      SAL433839                                  18,290.00                             48,22,289.27
+14-12-2026       NEFT INWARD ESTMN62026121441320 SHAURIKA REALTY       ESTMN62026121441320                               2,02,226.18     50,24,515.45
+PVT LTD
+14-12-2026       RTGS CR-NGTB0000591-KRISHMORA BUILDCON                      PLMVR52026121474889                                   3,93,530.00 54,18,045.45
+LIMITED-SAMPLE YARDS-PLMVR52026121474889
+14-12-2026       UP1/419460654268/RAVISH K SAMPLE/PAYMENT                     419460654268                                               23,500.00     54,41,545.45
+15-12-2026      NEFT-PLMVN62026121517591-RUVELLE DEVELOPERS PLMVN62026121517591       |                 |    1,52,220.00     55,93,765.45
+LTD-BROKERAGE NOV26
+15-12-2026       NEFT INWARD MERBN62026121521331 BELLOMIRA                MERBN62026121521331                               4,68,460.00     60,62,225.45
+DEVELOPERS LTD
+15-12-2026       INF/INFT/059971816473/BRINDAVELLE INFRA LLP/INV 326         059971816473                                            ~ 1,64,610.00 6 2,26,835.45
+15-12-2026       INF/INFT/844465370500/ARAVELLE ESTATES PRIVATE             844465370500         i                                7,63,215.24     69,90,050.69
+LIMITED/INV 943
+15-12-2026       NEFT-SLVMN62026121591412-GIRIVANTA INFRA LLP-INV 214 | SLVMN62026121591412        |                           7,080.00     69,97,130.69 |
+15-12-2026        NEFT-DLTN N62026121583263-JORVANTA HABITAT PRIVATE   DLTNN62026121583263                                    2,57,000.00      72,54,130.69
+LIMITED-INV 214
+15-12-2026       ELECTRICITY BILL SAMPLE POWER CHG876480                     CHG876480                           2,43,080.00                          70,11,050.69
+15-12-2026       RTGS CR-THNF0000485-BRINDAVELLE INFRA LLP-SAMPLE    ~ MERBR52026121577941                                 1,93,520.00      72,04,570.69
+YARDS-MERBR5202612157 7941
+15-12-2026      OWN TRF FROM SAMPLE YARDS CAPITAL                          OTR285476                                             7,50,000.00     79,54,570.69
+15-12-2026      OFFICE RENT DEC26 CHG344881                                    CHG344881           i             1,03,840.00  iG                    78,50,730.69
+Debit count                         5
+Debit total                            8,55,500.00
+Credit count                        15
+Credit total                          71,76,230.69
+Closing balance             78,50,730.69
+ACCOUNT 2                       SAMPLE YARDS INTERIORS
+Opening balance              4,02,100.00
+| Date   E          Particulars  Be            Chq/ Ref No                              Debit             Credit           Balance |
+1412-2026 IMPS-461866941553-KALYSTRAESTATES PRIVFINALBILL 461866941553 | —S—-|_—-8 43,000.00 12,45,100.00
+14-12-2026 _ INF/INFT/064088621547/ILMORA HOMES PVT LTD/INV 586         064088621547                                              8,39,000.00 —20,84,100.00
+14-12-2026      VENDOR PAYMENT SAMPLE CLOUD HOSTING CHG462210       CHG462210                            79,060.00                        20,05,040.00
+14-12-2026      OFFICE RENT DEC26 SAL888951                   ;                 SAL888951                         3,14,470.00                       16,90,570.00
+14-12-2026     | RTGS CR-THNF0000949-VELMORA ESTATES PVT                  LTSFR52026121494893                              1,54,580.00     18,45,150.00
+LTD-SAMPLE YARDS-LTSFR52026121494893
+14-12-2026        INF/INFT/083243631847/ZENKORA ESTATES PRIVATE                083243631847                                                    76,110.00      19,21,260.00
+LIMITED/INV 906
+14-12-2026        INF/INFT/015881819063/GIRIVANTA INFRA LLP/INV 795               015881819063                                               22,21,000.00      41,42,260.00
+14-12-2026       NEFT-DLTNN62026121429425-RUVELLE DEVELOPERS             DLTNN62026121429425                                9,43,500.92     50,85, 760.92
+LTD-OCT26 PAYOUT
+14-12-2026        NEFT RETURN-SLVMN62026121435455-ACCOUNT CLOSED       SLVMN62026121435455                                      58,000.00      51,43,760.92
+14-12-2026       NEFT-DLTNN62026121433745-DUNMARROW VENTURES LLP —=DLTNN62026121433745                                4,67,870.00      56,11,630.92
+14-12-2026        SALARY TRANSFER BATCH ACH258385                                    ACH258385                               1,95,290.00                             54,16,340.92
+14-12-2026       CMS/CMS6428942987/OAKHOLLOW TOWNSHIP PVT LTD          CMS6428942987                                          12,43,938.41     66,60,279.33
+Page 1 Invented data for a practice project.

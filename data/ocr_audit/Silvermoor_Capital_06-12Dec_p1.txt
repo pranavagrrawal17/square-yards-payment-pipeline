@@ -1,0 +1,64 @@
+SILVERMOOR BANK                                           SAMPLE, NOT A REAL BANK
+Account name                  SAMPLE YARDS CAPITAL
+Account number                 XXXXXXXX0000 (sample)
+Statement period              06/12/26 to 12/12/26
+Currency                             INR
+Opening balance                30,28,031.20
+| Date          Narration                                                          Chq./Ref.No.                       Value Dt Withdrawal Amt. Deposit Amt. Closing Balance |
+06/12/26       IMPS-562528456186-GIRIVANTA INFRA LLP-FINAL         562528456186                        06/12/26                                    3,22,140.00         33,50,171.20
+BILL
+06/12/26 | OFFICE RENT DEC26 SAL613575                           SAL613575                         06/12/26            2,49,570.00                           31,00,601.20
+06/12/26       NEFT INWARD THNFN62026120669814 KESTOVAR       THNFN62026120669814           06/12/26                                    6,65,000.00         37,65,601.20
+FINANCE LIMITED
+06/12/26       NEFT-SLVMN62026120687477-NAVARELLE                  SLVMN62026120687477           06/12/26                                    3,76,420.00         41,42,021.20
+LIFESPACES LIMITED-OCT26 PAYOUT
+06/12/26 = CMS/CMS6918044186/MIROVANTA REALTY PVTLTD CMS6918044186                      06/12/26                                     22,94,000.00          64,36,021.20
+06/12/26       BY CLG 095631 BRINDAVELLE INFRA LLP                   095631                                 06/12/26                                   4,49,537.83         68,85,559.03
+06/12/26       RTGS CR-ESTM0000885-MIROVANTA REALTY PVT       DLTNR52026120624385            06/12/26                                   12,50,000.00         81,35,559.03
+LTD-SAMPLE YARDS-DLTNR52026120624385
+07/12/26       BY CLG 546180 VAISHORA PROJECTS LLP                  546180                                   07/12/26                                     3,59,310.00         84,94,869.03
+07/12/26      NEFT INWARD DLTNN62026120724664 KRISHMORA — DLTNN62026120724664          07/12/26                                6,74,575.84        91,69,444.87
+BUILDCON LIMITED
+07/12/26 + =NEFT-HBLBN62026120784852-BRINDAVELLE INFRA —_HBLBN62026120784852          07/12/26                                  95,580.00        92,65,024.87
+LLP-FINAL BILL
+07/12/26 §=RTGS CR-NGTB0000950-BELLOMIRA DEVELOPERS — THNFR52026120757978          07/12/26                                    56,674.85 |       93,21,699.72
+LTD-SAMPLE YARDS-THNFR52026120757978
+07/12/26      NEFT INWARD STNCN62026120749996 RUVELLE         STNCN62026120749996          07/12/26                                  3,16,830.00        96,38,529.72
+DEVELOPERS LTD
+07/12/26       IMPS-557566055483-BLUEQUARRY INFRATECH           557566055483                        07/12/26                                  22,35,000.00       1,18,73,529.72
+LLP-FINAL BILL
+07/12/26       UPI/670887853162/JATIN P SAMPLE/PAYMENT             670887853162                        07/12/26                                      25,500.00       1,18,99,029.72
+07/12/26 | NEFT INWARD MERBN62026120773608 SAROVANTA |MERBN62026120773608          07/12/26                                   4,50,000.00       1,23,49,029.72
+PROMOTERS AND BUILDERS
+07/12/26      RTGS CR-NGTB0000676-KESTOVAR HOUSING           QUAYR52026120795982          07/12/26                             1,02,00,000.00      2,25,49,029.72
+FINANCE LTD-SAMPLE
+YARDS-QUAYR52026120795982
+07/12/26 | NEFT INWARD LTSFN62026120739182 DRIVANTA        LTSFN62026120739182          07/12/26                               3,75,000.00      2,29,24,029.72
+HOMES PVT LTD
+08/12/26       INF/INFT/640320191722/STONEWICK                          640320191722                        08/12/26                                    2,80,250.00       2,32,04,279.72
+CONSTRUCTIONS LTDIINV 731
+08/12/26       ELECTRICITY BILL SAMPLE POWER SAL750580           SAL750580                             08/12/26              2,98,540.00                             2,29,05,739.72
+08/12/26 BY CLG 091016 LAKSHORA HABITAT PRIVATE              091016                                  08/12/26                                  14,03,000.00       2,43,08,739.72
+LIMITED
+08/12/26       SALARY TRANSFER BATCH ACH938327                       ACH938327                             08/12/26               2,92,640.00                              2,40,16,099.72
+08/12/26      BY CLG 011593 VAISHORA PROJECTS LLP                 011593                                 08/12/26                                     81,420.00      2,40,97,519.72
+08/12/26 | RTGS CR-ESTM0000578-RUVELLE DEVELOPERS        PLMVR52026120867471          08/12/26                                18,75,000.00      2,59,72,519.72
+LTD-SAMPLE YARDS-PLMVR52026120867471
+08/12/26       RTGS CR-NGTB0000331-MIROVANTA REALTY PVT        ESTMR52026120852877           08/12/26                                        61,950.00       2,60,34,469.72
+LTD-SAMPLE YARDS-ESTMR52026120852877
+08/12/26 § COURIER CHARGES SAMPLE POST SAL404309           SAL404309                            08/12/26              1,69,920.00                            2,58,64,549.72
+08/12/26      NEFT CHARGES INCL GST SAL314335                      SAL314335                           08/12/26               57,820.00                           2,58,06,729.72
+08/12/26 |= TDS PAYMENT CHALLAN 280 ACH814957                      ACH814957                              08/12/26               1,78,180.00                               2,56,28,549.72
+08/12/26 = CMS/CMS6627125204/BRINDAVELLE INFRA LLP           CMS6627125204                     08/12/26                                  13,56,000.00       2,69,84,549.72
+09/12/26       NEFT-THNFN62026120962695-JORVANTA HABITAT       THNFN62026120962695           09/12/26                                      48,970.00       2,70,33,519.72
+PRIVATE LIMITED-UNIT BOOKING FEE
+09/12/26 | SAMPLE STATIONERS VND271052                             VND271052                           09/12/26              2,41,900.00                            2,67,91,619.72
+09/12/26      NEFT INWARD MERBN62026120955183 CORVANTA | MERBN62026120955183          09/12/26                            | 12,68,000.00      2,80,59,619.72
+REALTY PVT LTD
+09/12/26      NEFT INWARD PLMVN62026120955572 ORIVANTA       PLMVN62026120955572          09/12/26                               11,98,579.67      2,92,58,199.39
+LIFESPACES L
+09/12/26       CMS/CMS3022654908/KALYSTRA ESTATES PRIVATE | CMS3022654908                     09/12/26                                    1,68,150.00       2,94,26,349.39
+LIMITED
+10/12/26 RTGS CR-MERB0000810-KESTOVAR FINANCE            STNCR52026121043059          10/12/26                                  9,20,000.00      3,03,46,349.39
+LIMITED-SAMPLE YARDS-STNCR52026121043059
+Page 1 Invented data for a practice project.

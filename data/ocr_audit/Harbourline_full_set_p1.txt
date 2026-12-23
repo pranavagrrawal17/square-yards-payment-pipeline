@@ -1,0 +1,104 @@
+HARBOURLINE BANK                                           SAMPLE, NOT A REAL BANK
+
+Account name                  SAMPLE YARDS CONSULTING
+
+Account number                XXXXXXXX0000 (sample)
+
+Statement period              17/12/26 to 18/12/26
+
+Currency                             INR
+
+Opening balance              9,77,010.00
+
+Date          Narration                                                        Chq./Ref.No.                       Value Dt Withdrawal Amt. Deposit Amt. Closing Balance
+
+17/12/26      SAMPLE INSURANCE PREMIUM VND872226              VND872226                        17/12/26            1,85,850.00                             7,91,160.00
+
+17/12/26       COURIER CHARGES SAMPLE POST VND393655          VND393655                            17/12/26              3,74,060.00                                4,17,100.00
+
+17/12/26       CMS/CMS1434613096/ YASHMORA HABITAT PRIVATE | CMS1434613096                     17/12/26                                    3,28,630.00           7,45,730.00
+LIMITED
+
+17/12/26       UPI/770091729617/GOPAL V SAMPLE/PAYMENT           770091729617                        17/12/26                                       4,000.00           7,49,730.00
+
+17/12/26      BY CLG 860704 KRISHMORA BUILDCON LIMITED        860704                              17/12/26                                3,61,670.00         11,11,400.00
+
+17/12/26       CMS/CMS8083522526/WYNDELLE BUILDCON              CMS8083522526                     17/12/26                                  12,81,000.00         23,92,400.00
+LIMITED
+
+17/12/26       INF/INFT/010952959142/DEVASHRA LIFESPACES         010952959142                        17/12/26                                    3,83,500.00         27,75,900.00
+LIMITED/INV 873
+
+17/12/26       IMPS-597980433977-BELLOMIRA DEVELOPERS           597980433977                        17/12/26                                    2,67,000.00         30,42,900.00
+LTD-MILESTONE 2
+
+17/12/26       RTGS CR-DLTN0000372-SOLVANTA PROMOTERS         HBLBR52026121720362           17/12/26                                  22,26,000.00         52,68,900.00
+AND BUILDERS-SAMPLE
+YARDS-HBLBR52026121720362
+
+17/12/26      BY CLG 034624 SILVERTERN REALCON PVT LTD        034624                              17/12/26                               20,92,000.00        73,60,900.00
+
+17/12/26      NEFT INWARD NGTBN62026121790016 NIMBORA        NGTBN62026121790016          17/12/26                                16,81,000.00        90,41,900.00
+DEVELOPERS LTD
+
+17/12/26       NEFT-LTSFN62026121722136-LAKSHORA HABITAT       LTSFN62026121722136            17/12/26                                    5,96,000.00         96,37,900.00
+PRIVATE LIMITED-OCT26 PAYOUT
+
+17/12/26      CMS/CMS5808540485/ILMORA HOMES PVT LTD          CMS5808540485                   17/12/26                                  78,470.00        97,16,370.00
+
+17/12/26      OFFICE RENT DEC26 SAL444802                           SAL444802                         17/12/26              15,340.00                           97,01,030.00
+
+17/12/26       IMPS-342426930102-TARANGELLE                             342426930102                        17/12/26                                    5,22,740.00       1,02,23,770.00
+LIFESPACES-MILESTONE 2
+
+17/12/26       ELECTRICITY BILL SAMPLE POWER SAL287717           SAL287717                             17/12/26                 77,290.00                             1,01,46,480.00
+
+17/12/26       RTGS CR-THNF0000997-SAROVANTA PROMOTERS      MERBR52026121793019           17/12/26                                    2,15,940.00       1,03,62,420.00
+AND BUILDERS-SAMPLE
+YARDS-MERBR52026121793019
+
+17/12/26       NEFT-DLTNN62026121733601-PRAVELLA INFRA            DLTNN62026121733601             17/12/26                                          93,860.21       1,04,56,280.21
+LLP-FINAL BILL
+
+17/12/26       ELECTRICITY BILL SAMPLE POWER ACH539597           ACH539597                             17/12/26               1,32,750.00                              1,03,23,530.21
+
+17/12/26      CMS/CMS6750486521/REDFERN LAND HOLDINGS       CMS6750486521                    17/12/26                                  2,92,050.00      1,06,15,580.21
+LLP
+
+17/12/26       IMPS-628543751495-INDRAVELLE BUILDCON               628543751495                        17/12/26                                    6,13,824.95       1,12,29,405.16
+LIMITED-UNIT BOOKING FEE
+
+18/12/26      CMS/CMS2863518960/INDRAVELLE BUILDCON           CMS2863518960                   18/12/26                                4,73,180.00      1,17,02,585.16
+LIMITED
+
+18/12/26       CMS/CMS3225032708/JORVANTA HABITAT PRIVATE      CMS3225032708                     18/12/26                                    3,93,530.00       1,20,96,115.16
+LIMITED
+
+18/12/26      NEFT-LTSFN62026121892891-LAKSHORA HABITAT       LTSFN62026121892891            18/12/26                                    2,66,680.00       1,23,62,795.16
+PRIVATE LIMITED-OCT26 PAYOUT
+
+18/12/26      RTGS CR-QUAY0000140-OAKHOLLOW TOWNSHIP       THNFR52026121853701           18/12/26                                    3,15,254.17       1,26,78,049.33
+PV-SAMPLE YARDS-THNFR52026121853701
+
+18/12/26      RTGS CR-LTSF0000737-SOLVANTA PROMOTERS         LTSFR52026121875566            18/12/26                                  10,14,200.74       1,36,92,250.07
+AND BUILDERS-SAMPLE
+YARDS-LTSFR52026121875566
+
+18/12/26      NEFT-DLTNN62026121860400-SHAURIKA REALTY         DLTNN62026121860400            18/12/26                                    1,74,640.00       1,38,66,890.07
+PVT LTD-UNIT BOOKING FEE
+
+18/12/26      NEFT INWARD SLVMN62026121810648 MEGHVANTA SLVMN62026121810648           18/12/26                                  9,26,000.00      1,47,92,890.07
+ESTATES PRIVATE LIMITED
+
+18/12/26       BY CLG 084385 LAKSHORA HABITAT PRIVATE              084385                                  18/12/26                                    5,16,250.00       1,53,09,140.07
+LIMITED
+
+18/12/26       INF/INFT/382610347122/INDRAVELLE BUILDCON          382610347122                        18/12/26                                   4,02,970.00       1,57,12,110.07
+LIMITED/INV 667
+
+18/12/26       INF/INFT/009683864046/GREENMESA PROJECTS         009683864046                        18/12/26                                  18,28,000.00       1,75,40,110.07
+LLP/INV 344
+
+18/12/26      GST PAYMENT CHALLAN NOV26 ACH602167              ACH602167                          18/12/26               16,520.00                           1,75,23,590.07
+
+Page 1 Invented data for a practice project.

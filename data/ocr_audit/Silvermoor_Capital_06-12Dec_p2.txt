@@ -1,0 +1,84 @@
+SILVERMOOR BANK                                            SAMPLE, NOT A REAL BANK
+
+10/12/26      RTGS CR-ESTM0000672-JADEVALE PROJECTS           HBLBR52026121075535           10/12/26                                  3,79,370.00      3,07,25,719.39
+LLP-SAMPLE YARDS-HBLBR52026121075535
+
+10/12/26      INF/INFT/055939298170/REDFERN LAND HOLDINGS _—_ 055939298170                      10/12/26                                1,69,330.00      3,08,95,049.39
+LLP/INV 876
+
+10/12/26      BY CLG 073037 MIROVANTA REALTY PVT LTD            073037                              10/12/26                                3,93,000.00      3,12,88,049.39
+
+10/12/26      CMS/CMS7860518376/DEVASHRA LIFESPACES L         CMS7860518376                     10/12/26                                    2,56,650.00       3,15,44,699.39
+
+10/12/26       IMPS-825753707308-HALCYRA PROJECTS                  825753707308                        10/12/26                                    3,58,130.00       3,19,02,829.39
+LLP-BROKERAGE NOV26
+
+10/12/26      RTGS CR-HBLB0000605-KESTOVAR HOUSING            SLVMR52026121026445           10/12/26                                  2,38,950.00      3,21,41,779.39
+FINANCE LTD-SAMPLE
+YARDS-SLVMR52026121026445
+
+10/12/26      INTEREST CREDIT FOR THE PERIOD NOV26             INT680431                          10/12/26                                     794.27      3,21,42,573.66
+
+10/12/26      NEFT-ESTMN62026121022515-DRIVANTA HOMES         ESTMN62026121022515           10/12/26                                  16,80,000.00       3,38,22,573.66
+PVT LTD-INV 214
+
+10/12/26      OFFICE RENT DEC26 SAL767526                           SAL767526                         10/12/26            2,21,250.00                         3,36,01,323.66
+
+10/12/26       NEFT-STNCN62026121085893-DUNMARROW               STNCN62026121085893           10/12/26                                    3,79,000.00       3,39,80,323.66
+VENTURES LLP
+
+10/12/26      SALARY TRANSFER BATCH VND770913                    VND770913                          10/12/26             2,72,580.00                           3,37,07,743.66
+
+10/12/26       NEFT-NGTBN62026121069676-BELLOMIRA                  NGTBN62026121069676           10/12/26                                  16,12,000.00       3,53,19,743.66
+DEVELOPERS LTD-MILESTONE 2
+
+11/12/26       CMS/CMS3768917760/VAISHORA PROJECTS LLP         CMS3768917760                     11/12/26                                  11,35,917.97       3,64,55,661.63
+
+11/12/26      OFFICE RENT DEC26 ACH365966                           ACH365966                         11/12/26            1,10,330.00                         3,63,45,331.63
+
+11/12/26       UPI/375474154773/MEERA T SAMPLE/PAYMENT           375474154773                        11/12/26                                      21,000.00       3,63, 66,331.63
+
+11/12/26      OWN TRF FROM SAMPLE YARDS CAPITAL                OTR366304                          11/12/26                                 5,00,000.00      3,68,66,331.63
+
+11/12/26       NEFT-SLVMN62026121131782-HARVANTA                    SLVMN62026121131782            11/12/26                                      62,540.00       3,69,28,871.63
+PROMOTERS AND BUILDERS-BROKERAGE NOV26
+
+11/12/26       COURIER CHARGES SAMPLE POST SAL915321           SAL915321                            11/12/26              4,04,740.00                            3,65,24,131.63
+
+11/12/26       CMS/CMS4431736751/SHAURIKA REALTY PVT LTD       CMS4431736751                      11/12/26                                    19,33,000.00       3,84,57,131.63
+
+11/12/26      BY CLG 056517 LUMIVARA DEVELOPERS LTD            056517                              11/12/26                               18,03,950.37      4,02,61,082.00
+
+12/12/26       IMPS-120266279736-STONEWICK                              120266279736                        12/12/26                                    2,57,830.00       4,05,18,912.00
+CONSTRUCTIO-OCT26 PAYOUT
+
+12/12/26      GST PAYMENT CHALLAN NOV26 CHG971697              CHG971697                          12/12/26               44,250.00                           4,04,74,662.00
+
+12/12/26      IMPS-198409937974-JADEVALE PROJECTS LLP-UNIT 198409937974                       12/12/26                                  3,49,870.00      4,08,24,532.00
+BOOKING FEE
+
+12/12/26       INF/INFT/900471848078/GIRIVANTA INFRA LLP/INV       900471848078                        12/12/26                                    2,71,642.69       4,10,96,174.69
+264
+
+12/12/26       INF/INFT/439744025219/ILMORA HOMES PVT LTD/INV 439744025219                         12/12/26                                    14,35,000.00       4,25,31,174.69
+533
+
+12/12/26       NEFT RETURN-SLVMN62026121286535-ACCOUNT       SLVMN62026121286535           12/12/26                                      19,000.00      4,25,50,174.69
+CLOSED
+
+12/12/26       NEFT-DLTNN62026121261375-ZEPHRANA CAPITAL       DLTNN62026121261375            12/12/26                                    5,60,380.51      4,31,10,555.20
+SERVICES PRIVATE LIMITED-BROKERAGE NOV26
+
+12/12/26      CMS/CMS7916226249/ULVARA HOMES PVT LTD          CMS7916226249                    12/12/26                                 11,41,912.53      4,42,52,467.73
+
+Debit count                          12
+
+Debit total                            25,41,720.00
+
+Credit count                      50
+
+Credit total                          4,37,66,156.53
+
+Closing balance              4,42,52,467.73
+
+Page 2 Invented data for a practice project.

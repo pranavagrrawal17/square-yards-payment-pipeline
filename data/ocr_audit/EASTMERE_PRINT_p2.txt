@@ -1,0 +1,46 @@
+EASTMERE BANK                                                                                                SAMPLE, NOT A REAL BANK
+
+SL     DATE        PARTICULARS                                                                REFERENCE                         WITHDRAWALS           DEPOSITS               BALANCE
+YARDS -HBLBR52026121559226
+
+29     15DEC26     NEFT -MERBN62026121543556-ARAVELLE ESTATES PRIVATE LIMITED-UNIT BOOKING     MERBN62026121543556                                    205910.90           16432711.81
+FEE
+
+30     15DEC26     NEFT-NGTBN62026121525006-SOLVANTA PROMOTERS AND BUILDERS-FINAL BILL        NGTBN62026121525006                                      14750.00           16447461.81
+
+31     15DEC26     UPI/682808864211/MEERA T SAMPLE/PAYMENT                                    682808864211                                            13500 .00           16460961. 81
+
+32     1SDEC26     RTGS CR-DLTNOQ00336-REDFERN LAND HOLDINGS-SAMPLE                           STNCR52026121516984                                    1404516.55           17865478.36
+YARDS -STNCR52026121516984
+
+33     ASDEC26     NEFT INWARD NGTBN62026121576675 RUVELLE DEVELOPERS LTD                     NGTBN62026121576675                                      28910.00           17894388 .36
+
+34     16DEC26     CMS/CMS8617641157/LUMIVARA DEVELOPERS LTD                                  CMS8617641157                                          1528000.00           19422388 .36
+
+35     16DEC26      NEFT -NGTBN62026121655126-GIRIVANTA INFRA LLP-INV 214                       NGTBN62026121655126                                    1317692.31           20740080. 67
+
+36     16DEC26     IMPS -879522907777-ZEPHRANA CAPITAL SERVICES PRIVATE LIMITED-INV 214        879522907777                                           205320.00           20945400 .67
+
+37     16DEC26     NEFT-PLMVN62026121620534-VELMORA INTERIORS LLP-MILESTONE 2                 PLMVN62026121620534                                    644000 .00           21589400 .67
+
+38     16DEC26     NEFT-THNFN62026121612573-VAISHORA PROJECTS LLP-OCT26 PAYOUT                THNFN62026121612573                                    331000.90           21920400 .67
+
+39     16DEC26     SAMPLE STATIONERS ACH542120                                                ACH542120                            28910.00                              21891490 .67
+
+40     16DEC26     CASH DEPOSIT BRANCH 7207 CDP333231                                         CDP333231                                               71000 .00           21962490 .67
+
+41     16DEC26     SAMPLE INSURANCE PREMIUM SAL401878                                         SAL401878                           356360 .00                              21606130 .67
+
+42     16DEC26      IMPS-940094923899-RUVELLE DEVELOPERS LTD-UNIT BOOKING FEE                  940094923899                                           106790.00           21712920.67
+
+Debit count           9
+
+Debit total         1222480.00
+
+Credit count          33
+
+Credit total        20724950 .67
+
+Closing balance       21712920 .67
+
+Page 2   Invented data for a practice project.

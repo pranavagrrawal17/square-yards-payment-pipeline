@@ -1,0 +1,37 @@
+EASTMERE BANK                                                                                                SAMPLE, NOT A REAL BANK
+Account name          SAMPLE YARDS CONSULTING
+Account number        XXXXXXXX0000 (sample)
+Statement period      13DEC26 TO 16DEC26
+Currency              INR
+Opening balance       2210450. 00
+SL     DATE        PARTICULARS                                                                REFERENCE                         WITHDRAWALS           DEPOSITS               BALANCE
+2      13DEC26     CMS/CMS6488285729/0AKHOLLOW TOWNSHIP PVT LTD                               CMS6488285729                                           456970 .00            2836520.00
+3      13DEC26      GST PAYMENT CHALLAN NOV26 SAL702654                                        SAL702654                            81420.00                               2755100.00
+4      13DEC26      INTEREST CREDIT FOR THE PERIOD NOV26                                       INT155760                                                2802.41            2757902.41
+5      13DEC26     RTGS CR-QUAY0000741-ZEPHRANA CAPITAL SERVICES PRIVATE LIMITED-SAMPLE       DLTNR52026121375151                                     529230.00            3287132.41
+YARDS -DLTNR52026121375151
+6      13DEC26     RTGS CR-PLMVOO00713-MEGHVANTA ESTATES PRIVATE LIMITED-SAMPLE               STNCR52026121359322                                   1950000 .00            5237132.41
+YARDS -STNCR52026121359322
+7      13DEC26     CMS/CMS3508472387/CORVANTA REALTY PVT LTD                                  CMS3508472387                                          427160.90            5664292.41
+8      13DEC26     INF/INFT/025590222977/SOLVANTA PROMOTERS AND BUILDERS/INV 784              025590222977                                          1626531.35            7290823.76
+9      13DEC26     VENDOR PAYMENT SAMPLE CLOUD HOSTING CHGS565547                              CHG565547                            99710.00                               7191113.76
+10     13DEC26     RTGS CR-NGTBOOO0232-CORVANTA REALTY PVT LTD-SAMPLE                         NGTBR52026121387870                                    284970 .00            7476083.76
+YARDS -NGTBR52026121387870
+11     13DEC26     NEFT-HBLBN62026121399335-PELLORIN BUILDCON PVT LTD                         HBLBN62026121399335                                    1495088 .05            8971171.81
+12     13DEC26     NEFT INWARD PLMVNG2026121350018 KRISHMORA BUILDCON LIMITED                 PLMVN62026121350018                                    2218000 .00           11189171.81
+13     13DEC26     NEFT INWARD QUAYN62026121398119 CORVANTA REALTY PVT LTD                    QUAYN62026121398119                                    296770.00           11485941.81
+14     14DEC26     BY CLG 093153 SAROVANTA PROMOTERS AND BUILDERS                             093153                                                 281000 .00           11766941,81
+15     14DEC26     NEFT-LTSFN62026121471786-DRIVANTA HOMES PVT LTD-MILESTONE 2                LTSFN62026121471786                                     898000 .00           12664941.81
+16     14DEC26     NEFT INWARD SLVMN62026121434551 HARVANTA PROMOTERS AND BUILDERS            SLVMN62026121434551                                     38350.00           12703291.81
+17     14DEC26     ELECTRICITY BILL SAMPLE POWER ACH630232                                    ACH630232                            30090 .00                              12673201.81
+18     14DEC26     VENDOR PAYMENT SAMPLE CLOUD HOSTING SAL874078                              SAL874078                           312700.00                              12360501.81
+19     14DEC26     GST PAYMENT CHALLAN NOV26 SAL723973                                        SAL723973                            51330.00                              12309171.81
+20     15DEC26     NEFT-ESTMNG62026121564576-JORVANTA HABITAT PRIV-OCT26 PAYOUT                ESTMN62026121564576                                     246030 .00           12555201.81
+21     A5DEC26     OWN TRF FROM SAMPLE YARDS CAPITAL                                          OTR470677                                              900000 .00           13455201.81
+22     15DEC26     NEFT-STNCN62026121580349-GREENMESA PROJECTS LLP-OCT26 PAYOUT               STNCN62026121580349                                    1050000 00           14505201.81
+23     15DEC26     SAMPLE INSURANCE PREMIUM SAL691517                                         SAL691517                            17700.00                              14487501, 81
+24     15DEC26     COURIER CHARGES SAMPLE POST CHG216243                                      CHG216243                           244260 .00                              14243241.81
+25     15DEC26     NEFT INWARD STNCN62026121567282 LAKSHORA HABITAT PRIV                      STNCN62026121567282                                     130390.00           14373631.81
+26     15DEC26     CMS/CMS1776039972/TULVANA REALTY PVT LTD                                   CMS1776039972                                           109740,90           14483371.81
+27     15DEC26     RTGS CR-THNFOQ00875-ULVARA HOMES PVT LTD-SAMPLE YARDS-DLTNR52026121567378 OLTNR52026121567378                                    1580000.00           16063371.81
+Page 1   Invented data for a practice project.

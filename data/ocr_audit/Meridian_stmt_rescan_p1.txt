@@ -1,0 +1,82 @@
+MERIDIAN BANK                                              SAMPLE, NOT A REAL BANK
+
+Account name                   SAMPLE YARDS CAPITAL
+
+Account number                  XXXXXXXX0000 (sample)
+
+Statement period               10/12/2026 to 11/12/2026
+
+Currency                           INR
+
+Opening balance                24,66,656.21
+
+‘Date                 Particulars                                                                                Chq/ Ref No                                       Debit               Credit            Balance |
+
+10/12/2026      VENDOR PAYMENT SAMPLE CLOUD HOSTING CHG135212       CHG135212                         1,07,380.00                        23,59,276.21
+
+10/12/2026        IMPS-760405424685-OAKHOLLOW TOWNSHIP PVT                    760405424685                                                 4,86,160.00      28,45,436.21
+LTD-MILESTONE 2
+
+10/12/2026       NEFT INWARD NGTBN62026121029744 JORVANTA HABITAT       NGTBN62026121029744                                 4,63,740.00     33,09,176.21
+PRIVATE LIMITED
+
+10/12/2026      INF/INFT/713936055049/KRISHMORA BUILDCON LIMITED/INV 713936055049                                         30,680.00     33,39,856.21
+503
+
+10/12/2026       NEFT INWARD PLMVN62026121043338 DEVASHRA                 PLMVN62026121043338                                35,255.42     33,75,111.63
+LIFESPACES L
+
+10/12/2026       CMS/CMS8771099644/LAKSHORA HABITAT PRIVATE LIMITED | CMS8771099644                                          16,11,198.00     49,86,309.63
+
+10/12/2026       INF/INFT/072056832660/WYNDELLE BUILDCON LIMITED/INV     072056832660                                           3,68,160.00     53,54,469.63
+588
+
+10/12/2026       NEFT INWARD LTSFN62026121016480 BELLOMIRA                 LTSFN62026121016480                                3,64,620.00     57,19,089.63
+DEVELOPERS LTD
+
+10/12/2026      NEFT-HBLBN62026121033962-PELLORIN BUILDCON PVT LTD —HBLBN62026121033962                         21,66,000.00 |   78,85,089.63
+
+10/12/2026       NEFT INWARD QUAYN62026121053971 KESTOVAR FINANCE     QUAYN62026121053971                            18,28,000.00     97,13,089.63
+LIMITED
+
+10/12/2026      VENDOR PAYMENT SAMPLE CLOUD HOSTING CHG600282       CHG600282                             8,850.00                        97,04,239.63
+
+10/12/2026       INTEREST CREDIT FOR THE PERIOD NOV26                         INT169298                                                   2,645.82     97,06,885.45
+
+10/12/2026       UP1/820624431774/NILOFER S SAMPLE/PAYMENT                  820624431774                                           26,500.00     97,33,385.45
+
+11/12/2026        NEFT CHARGES INCL GST ACH316777                                       ACH316777                                  97,350.00                              96,36,035.45
+
+11/12/2026       INF/INFT/047967 252189/SAROVANTA PROMOTERS AND           047967252189                                          4,28,930.00 |  1,00,64,965.45
+BUILDERS/INV 689
+
+11/12/2026       COURIER CHARGES SAMPLE POST ACH212668                      ACH212668                             3,58,130.00                           97,06,835.45
+
+11/12/2026      IMPS-831294715029-KALYSTRA ESTATES PRIV-MILESTONE 2 | 831294715029                                       3,28,617.87 1,00,35,453.32
+
+11/12/2026       NEFT INWARD LTSFN62026121165798 JORVANTA HABITAT       LTSFN62026121165798                              2,49,000.00 1,02,84,453.32
+PRIVATE LIMITED
+
+11/12/2026       CMS/CMS6345260645/ZEPHRANA CAPITAL SERVICES              CMS6345260645                                              65,490.00 1,03,49,943.32
+PRIVATE LIMITED
+
+11/12/2026       CMS/CMS6345260645/ZEPHRANA CAPITAL SERVICES              CMS6345260645                                              11,800.00 1,03,61,743.32
+PRIVATE LIMITED
+
+11/12/2026      NEFT-ESTMN62026121159460-ULVARA HOMES PVT LTD-UNIT ESTMN62026121159460                            1,48,308.01 1,05,10,051.33
+BOOKING FEE
+
+11/12/2026      NEFT-PLMVN62026121158450-ULVARA HOMES PVT               PLMVN62026 121158450                            1,48,308.01 1,06,58,359.34
+LTD-BROKERAGE NOV26
+
+Debit count                         4
+
+Debit total                            5,71,710.00
+
+Credit count                      18
+
+Credit total                          87,63,413.13
+
+Closing balance             1,06,58,359.34
+
+Page 1 Invented data for a practice project

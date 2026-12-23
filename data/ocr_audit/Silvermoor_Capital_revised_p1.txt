@@ -1,0 +1,108 @@
+SILVERMOOR BANK                                           SAMPLE, NOT A REAL BANK
+
+Account name                  SAMPLE YARDS CAPITAL
+
+Account number                XXXXXXXX0000 (sample)
+
+Statement period               10/12/26 to 20/12/26
+
+Currency                             INR
+
+Opening balance              64,02,118.40
+
+| Date           Narration                                                            Chq./Ref.No.                        Value Dt Withdrawal Amt. Deposit Amt. Closing Balance |
+
+aba eet PR eR AN RES SE PUES SO aS De ne a SE Sas ar Ses ete   Shee ee SSS ee
+
+10/12/26       NEFT-ESTMN62026121022515-DRIVANTA HOMES         ESTMN62026121022515           10/12/26                                  16,80,000.00         80,82,118.40
+PVT LTD-INV 214
+
+10/12/26       NEFT-NGTBN62026121069676-BELLOMIRA                  NGTBN62026121069676           10/12/26                                  16,12,000.00         96,94,118.40
+DEVELOPERS LTD-MILESTONE 2
+
+11/12/26       CMS/CMS3768917760/VAISHORA PROJECTS LLP         CMS3768917760                     11/12/26                                  11,35,917.97       1,08,30,036.37
+
+11/12/26       NEFT-SLVMN62026121131782-HARVANTA                   SLVMN62026121131782           11/12/26                                      62,540.00       1,08,92,576.37
+PROMOTERS AND BUILDERS-BROKERAGE NOV26
+
+11/12/26       CMS/CMS443173675U/SHAURIKA REALTY PVT LTD       CMS4431736751                      11/12/26                                    19,42,000.00       1,28,34,576.37
+
+11/12/26      BY CLG 056517 LUMIVARA DEVELOPERS LTD             056517                                11/12/26                                 18,03,950.37      1,46,38,526.74
+
+12/12/26       IMPS-120266279736-STONEWICK                              120266279736                        12/12/26                                    2,57,830.00       1,48,96,356.74
+CONSTRUCTIO-OCT26 PAYOUT
+
+12/12/26      IMPS-198409937974-JADEVALE PROJECTS LLP-UNIT 198409937974                      12/12/26                                3,49,870.00      1,52,46,226.74
+BOOKING FEE
+
+12/12/26       INF/INFT/900471848078/GIRIVANTA INFRA LLP/INV       900471848078                        12/12/26                                    2,71,642.69       1,55, 17,869.43
+264
+
+12/12/26       INF/INFT/439744025219/ILMORA HOMES PVT LTD/INV | 439744025219                           12/12/26                                      14,35,000.00       1,69,52,869.43
+533
+
+12/12/26       NEFT-DLTNN62026121261375-ZEPHRANA CAPITAL       DLTNN62026121261375            12/12/26                                    5,60,380.51       1,75,13,249.94
+SERVICES PRIVATE LIMITED-BROKERAGE NOV26
+
+12/12/26      CMS/CMS7916226249/ULVARA HOMES PVT LTD          CMS7916226249                    12/12/26                                 11,41,912.53      1,86,55,162.47
+
+13/12/26      NEFT-DLTNN62026121394175-DRIVANTA HOMES PVT | DLTNN62026121394175           13/12/26                                10, 76,169.17      1,97,31,331.64
+LTD-OCT26 PAYOUT
+
+13/12/26      NEFT INWARD LTSFN62026121311352 JORVANTA        LTSFN62026121311352           13/12/26                                   54,000.00      1,97,85,331.64
+HABITAT PRIVATE LIMITED
+
+13/12/26       IMPS-189064373562-VELMORA INTERIORS LLP-UNIT | 189064373562                        13/12/26                                  16,06,000.00       2,13,91,331.64
+BOOKING FEE
+
+13/12/26      RTGS CR-LTSF0000590-PRAVELLA INFRA                   HBLBR52026121350176           13/12/26                                    5,26,280.00       2,19,17,611.64
+LLP-SAMPLE YARDS-HBLBR52026121350176
+
+14/12/26 | VENDOR PAYMENT SAMPLE CLOUD HOSTING           ACH157255                         14/12/26             1,59,890.00                          2,17,57,721.64
+ACH157255
+
+14/12/26      CMS/CMS5995587492/DRIVANTA HOMES PVT LTD        CMS5995587492                    14/12/26                                 22,63,000.00      2,40,20,721.64
+
+15/12/26       NEFT-QUAYN62026121574242-PRAVELLA INFRA           QUAYN62026121574242            15/12/26                                       3,09,000.00       2,43,29,721.64
+LLP-MILESTONE 2
+
+15/12/26      SALARY TRANSFER BATCH SAL379407                    SAL379407                         15/12/26            3,16,240.00                         2,40,13,481.64
+
+15/12/26       INF/INFT/085384634938/NIMBORA DEVELOPERS          085384634938                        15/12/26                                      28,320.00       2,40,41,801.64
+LTD/INV 655
+
+16/12/26      SAMPLE STATIONERS CHG503510                            CHG503510                           16/12/26              2,41,310.00                            2.38,00,491.64
+
+16/12/26      IMPS-633864900639-VAISHORA PROJECTS               633864900639                      16/12/26                               15,36,000.00 | 2,53,36,491.64
+LLP-BROKERAGE NOV26
+
+16/12/26      NEFT-DLTNN62026121647692-ZENKORA ESTATES        DLTNN62026121647692            16/12/26                                  13,90,000.00       2,67,26,491.64
+PRIVA-UNIT BOOKING FEE
+
+16/12/26      COURIER CHARGES SAMPLE POST SAL555864           SAL555864                            16/12/26                33,040.00                            2,66,93,451.64
+
+17/12/26       NEFT-DLTNN62026121741181-BELLOMIRA                  DLTNN62026121741181            17/12/26                                    3,95,890.00       2,70,89,341.64
+DEVELOPERS LTD-FINAL BILL
+
+17/12/26       RTGS CR-STNC0000839-BRINDAVELLE INFRA             STNCR52026121794993           17/12/26                                    2,83,200.00       2,73,72,541.64
+LLP-SAMPLE YARDS-STNCR52026121794993
+
+18/12/26      INTEREST CREDIT FOR THE PERIOD NOV26              INT118714                           18/12/26                                     7,194.65      2,73,79,736.29
+
+18/12/26      NEFT INWARD PLMVN62026121838513 SHAURIKA       PLMVN62026121838513          18/12/26                                  3,38,660.00      2,77,18,396.29
+REALTY PVT LTD
+
+19/12/26       NEFT INWARD THNFN62026121940782 OAKHOLLOW | THNFN62026121940782           19/12/26                                    6,97,960.86       2,84,16,357.15
+TOWNSHIP PVT LTD
+
+19/12/26      VENDOR PAYMENT SAMPLE CLOUD HOSTING           ACH139339                         19/12/26             1,04,430.00                          2,83,11,927.15
+ACH139339
+
+19/12/26       CMS/CMS6173922638/KALYSTRA ESTATES PRIV          CMS6173922638                     19/12/26                                    1,29,613.89       2,84,41,541.04
+
+19/12/26      NEFT INWARD PLMVN62026121910485 LUMIVARA       PLMVN62026121910485          19/12/26                                  2,47,000.00      2,86,88,541.04
+DEVELOPERS LTD
+
+20/12/26      RTGS CR-ESTM0000297-LAKSHORA HABITAT              NGTBR52026122093322           20/12/26                                    5,98,000.00       2,92,86,541.04
+
+Page 1 Invented data for a practice project.

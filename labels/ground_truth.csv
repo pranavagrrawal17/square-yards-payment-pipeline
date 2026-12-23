@@ -1,0 +1,347 @@
+source_test,source_file,value_date,builder_canonical,amount,currency,direction,receiving_account,bank_reference,invoice_refs,expected_action,trap_type
+TEST 01,Test 1.pdf,2026-12-01,Sarovanta,1216000.00,INR,credit,Northgate Capital,940557616987,INV 988,accept,normal
+TEST 01,Test 1.pdf,2026-12-01,Halcyra,2031000.00,INR,credit,Northgate Capital,STNCN62026120146978,,accept,normal
+TEST 01,Test 1.pdf,2026-12-01,Tarangelle,1099848.11,INR,credit,Northgate Capital,981967273177,,accept,normal
+TEST 01,Test 1.pdf,2026-12-01,Velmora Interiors,192930.00,INR,credit,Northgate Capital,CMS8766344002,,accept,normal
+TEST 01,Test 1.pdf,2026-12-01,Zephrana,1529685.98,INR,credit,Northgate Capital,SLVMN62026120147787,,accept,normal
+TEST 01,Test 1.pdf,2026-12-02,Jadevale,157000.00,INR,credit,Northgate Capital,457178472671,,accept,normal
+TEST 01,Test 1.pdf,2026-12-02,Vaishora,712692.74,INR,credit,Northgate Capital,PLMVR52026120227010,,accept,normal
+TEST 01,Test 1.pdf,2026-12-02,Velmora Estates,171578.59,INR,credit,Northgate Capital,331908452059,,accept,normal
+TEST 01,Test 1.pdf,2026-12-03,Ruvelle,572000.00,INR,credit,Northgate Capital,CMS3792984162,,accept,normal
+TEST 01,Test 1.pdf,2026-12-03,Indravelle,1273000.00,INR,credit,Northgate Capital,CMS2836016105,,accept,normal
+TEST 01,Test 1.pdf,2026-12-01,Indravelle,516840.00,INR,credit,Harbourline Consulting,PLMVR52026120186164,,accept,normal
+TEST 01,Test 1.pdf,2026-12-01,Lumivara,307390.00,INR,credit,Harbourline Consulting,647258771884,,accept,normal
+TEST 01,Test 1.pdf,2026-12-01,Navarelle,63130.00,INR,credit,Harbourline Consulting,PLMVN62026120182052,,accept,normal
+TEST 01,Test 1.pdf,2026-12-02,Velmora Interiors,479080.00,INR,credit,Harbourline Consulting,021052185491,INV 398,accept,normal
+TEST 01,Test 1.pdf,2026-12-02,Zenkora,161660.00,INR,credit,Harbourline Consulting,ESTMN62026120260013,,accept,normal
+TEST 01,Test 1.pdf,2026-12-03,Yashmora,345740.00,INR,credit,Harbourline Consulting,CMS5579906593,,accept,normal
+TEST 01,Test 1.pdf,2026-12-03,Zephrana,509000.00,INR,credit,Harbourline Consulting,046450,,accept,normal
+TEST 01,Test 1.pdf,2026-12-03,Jadevale,545497.31,INR,credit,Harbourline Consulting,046590853801,INV 266,accept,normal
+TEST 01,Test 1.pdf,2026-12-03,Halcyra,322730.00,INR,credit,Harbourline Consulting,406925666363,INV 893,accept,normal
+TEST 01,Test 1.pdf,2026-12-03,Indravelle,24190.00,INR,credit,Harbourline Consulting,886423,,accept,normal
+TEST 02,Test 2.pdf,2026-12-02,Marovell,650000.00,AED,credit,Crescent Gulf Dubai,CGB3487645,,accept,fx_aed
+TEST 02,Test 2.pdf,2026-12-03,Zahravelle,880403.28,AED,credit,Crescent Gulf Dubai,CGB1845850,,accept,fx_aed
+TEST 02,Test 2.pdf,2026-12-05,Marovell,857000.00,AED,credit,Crescent Gulf Dubai,CGB3826538,,accept,fx_aed
+TEST 02,Test 2.pdf,2026-12-05,Tesselyn,145831.63,AED,credit,Crescent Gulf Dubai,CGB5778794,,accept,fx_aed
+TEST 02,Test 2.pdf,2026-12-08,Marovell,271936.44,AED,credit,Crescent Gulf Dubai,CGB7058602,,accept,fx_aed
+TEST 02,Test 2.pdf,2026-12-09,Marovell,860166.29,AED,credit,Crescent Gulf Dubai,CGB1083949,,accept,fx_aed
+TEST 02,Test 2.pdf,2026-12-03,Quillora,17163.76,AUD,credit,Coral Bay Australia,DC8112658,,accept,fx_aud
+TEST 02,Test 2.pdf,2026-12-04,Quillora,22718.95,AUD,credit,Coral Bay Australia,DC9324484,,accept,fx_aud
+TEST 02,Test 2.pdf,2026-12-07,Wattlemere,11911.34,AUD,credit,Coral Bay Australia,DC3097658,,accept,fx_aud
+TEST 02,Test 2.pdf,2026-12-09,Quillora,31869.55,AUD,credit,Coral Bay Australia,DC2582201,,accept,fx_aud
+TEST 02,Test 2.pdf,2026-12-09,Quillora,31869.55,AUD,credit,Coral Bay Australia,DC5154382,,accept,fx_aud
+TEST 02,Test 2.pdf,2026-12-04,Straitmoor,277000.00,SGD,credit,Tidewell Singapore,FAST2157116,,accept,fx_sgd
+TEST 02,Test 2.pdf,2026-12-06,Straitmoor,734491.30,SGD,credit,Tidewell Singapore,FAST7718835,,accept,fx_sgd
+TEST 02,Test 2.pdf,2026-12-08,Straitmoor,391606.57,SGD,credit,Tidewell Singapore,FAST1174432,,accept,fx_sgd
+TEST 02,Test 2.pdf,2026-12-09,Straitmoor,621578.34,SGD,credit,Tidewell Singapore,FAST7652373,,accept,amount_correction
+TEST 03,Test 3.pdf,2026-12-05,Navarelle,1824000.00,INR,credit,Lotusfield Capital,CMS1331159212,,accept,normal
+TEST 03,Test 3.pdf,2026-12-05,Navarelle,265500.00,INR,credit,Lotusfield Capital,HBLBN62026120544560,,accept,normal
+TEST 03,Test 3.pdf,2026-12-05,Tarangelle,1138000.00,INR,credit,Lotusfield Capital,212835769908,,accept,normal
+TEST 03,Test 3.pdf,2026-12-05,Ulvara,163590.46,INR,credit,Lotusfield Capital,LTSFN62026120588814,,accept,normal
+TEST 03,Test 3.pdf,2026-12-05,Wyndelle,363440.00,INR,credit,Lotusfield Capital,DLTNN62026120591697,,accept,normal
+TEST 03,Test 3.pdf,2026-12-05,Meghvanta,440140.00,INR,credit,Lotusfield Capital,PLMVN62026120538560,,accept,normal
+TEST 03,Test 3.pdf,2026-12-05,Ruvelle,118000.00,INR,credit,Lotusfield Capital,SLVMN62026120519796,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Orivanta,400610.00,INR,credit,Thornfield Dotcom,MERBN62026120849074,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Velmora Estates,390580.00,INR,credit,Thornfield Dotcom,CMS9837085386,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Lakshora,25960.00,INR,credit,Thornfield Dotcom,STNCN62026120817922,INV 214,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Corvanta,461380.00,INR,credit,Thornfield Dotcom,QUAYR52026120883725,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Sarovanta,106000.00,INR,credit,Thornfield Dotcom,063499,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Kestovar Housing,457840.00,INR,credit,Thornfield Dotcom,CMS9527913729,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Meghvanta,83780.00,INR,credit,Thornfield Dotcom,ESTMN62026120826407,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Wyndelle,733446.40,INR,credit,Thornfield Dotcom,011357,,accept,normal
+TEST 05,Test 5.pdf,2026-12-08,Brindavelle,1811903.64,INR,credit,Thornfield Dotcom,DLTNN62026120844796,,accept,normal
+TEST 12,test 12.pdf,2026-12-14,Bellomira,99120.00,INR,credit,Quayside Dotcom,CMS6856903634,,accept,normal
+TEST 12,test 12.pdf,2026-12-14,Wyndelle,97940.00,INR,credit,Quayside Dotcom,072130,,accept,normal
+TEST 06,test 6.pdf,2026-12-08,Nimbora,112690.00,INR,credit,Palmvale Consulting,QUAYN62026120867268,,accept,normal
+TEST 06,test 6.pdf,2026-12-08,Jorvanta,1715000.00,INR,credit,Palmvale Consulting,SLVMN62026120887592,,accept,normal
+TEST 06,test 6.pdf,2026-12-08,Sarovanta,96760.00,INR,credit,Palmvale Consulting,NGTBN62026120886210,,accept,normal
+TEST 06,test 6.pdf,2026-12-08,Lakshora,44840.00,INR,credit,Palmvale Consulting,DLTNN62026120875106,,accept,normal
+TEST 06,test 6.pdf,2026-12-08,Lumivara,48380.00,INR,credit,Palmvale Consulting,836152029944,INV 894,accept,normal
+TEST 06,test 6.pdf,2026-12-08,Jadevale,947000.00,INR,credit,Palmvale Consulting,161994569943,INV 859,accept,normal
+TEST 06,test 6.pdf,2026-12-08,Zephrana,2180000.00,INR,credit,Palmvale Consulting,STNCN62026120894874,,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Yashmora,372880.00,INR,credit,Palmvale Consulting,SLVMR52026120999551,,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Harvanta,1911000.00,INR,credit,Palmvale Consulting,CMS1567959650,,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Corvanta,218890.00,INR,credit,Palmvale Consulting,470567090488,,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Halcyra,238950.00,INR,credit,Palmvale Consulting,403301320598,INV 567,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Brindavelle,1663220.89,INR,credit,Palmvale Consulting,078046,,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Devashra,1827000.00,INR,credit,Palmvale Consulting,PLMVR52026120942482,,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Girivanta,243080.00,INR,credit,Palmvale Consulting,MERBN62026120959148,INV 214,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Mirovanta,63130.00,INR,credit,Palmvale Consulting,181378522238,INV 358,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Halcyra,397660.00,INR,credit,Palmvale Consulting,LTSFN62026120933257,,accept,normal
+TEST 06,test 6.pdf,2026-12-09,Brindavelle,1137032.09,INR,credit,Palmvale Consulting,CMS4808534704,,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Vaishora,416540.00,INR,credit,Deltanova Consulting,PLMVN62026121017544,INV 200,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Vaishora,1338394.87,INR,credit,Deltanova Consulting,MERBN62026120914613,INV 201,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Vaishora,36359.05,INR,credit,Deltanova Consulting,LTSFN62026120930514,INV 202,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Vaishora,1595126.54,INR,credit,Deltanova Consulting,THNFN62026121058930,INV 203,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Nimbora,395491.69,INR,credit,Deltanova Consulting,ESTMN62026121088568,INV 210,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Nimbora,105000.00,INR,credit,Deltanova Consulting,PLMVN62026120970907,INV 211,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Nimbora,906757.82,INR,credit,Deltanova Consulting,NGTBN62026120951413,INV 212,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Kalystra,453710.00,INR,credit,Deltanova Consulting,PLMVN62026120933437,INV 220,accept,multi_invoice_split
+TEST 07,test 7.pdf,2026-12-09,Kalystra,460200.00,INR,credit,Deltanova Consulting,PLMVN62026120933437,INV 221,accept,multi_invoice_split
+TEST 07,test 7.pdf,2026-12-09,Kalystra,228920.00,INR,credit,Deltanova Consulting,PLMVN62026120933437,INV 222,accept,multi_invoice_split
+TEST 07,test 7.pdf,2026-12-10,Kalystra,465094.89,INR,credit,Deltanova Consulting,LTSFN62026121081342,INV 223,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Kalystra,923000.00,INR,credit,Deltanova Consulting,SLVMN62026120949677,INV 224,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Velmora Interiors,495600.00,INR,credit,Deltanova Consulting,NGTBN62026121068865,INV 230,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Velmora Interiors,428930.00,INR,credit,Deltanova Consulting,THNFN62026121041082,INV 231,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Lakshora,178180.00,INR,credit,Deltanova Consulting,QUAYN62026121047478,INV 240,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Lakshora,547000.00,INR,credit,Deltanova Consulting,ESTMN62026120960261,INV 241,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Lakshora,344560.00,INR,credit,Deltanova Consulting,STNCN62026121061000,INV 242,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Lakshora,302670.00,INR,credit,Deltanova Consulting,MERBN62026120991703,INV 243,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Velmora Estates,836000.00,INR,credit,Deltanova Consulting,MERBN62026121048877,INV 250,accept,normal
+TEST 07,test 7.pdf,2026-12-09,Velmora Estates,1836621.84,INR,credit,Deltanova Consulting,PLMVN62026120911463,INV 251,accept,normal
+TEST 07,test 7.pdf,2026-12-10,Velmora Estates,10030.00,INR,credit,Deltanova Consulting,HBLBN62026121013830,INV 252,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Velmora Interiors,270124.36,INR,credit,Quayside Capital,CMS9914706755,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Ulvara,1306000.00,INR,credit,Quayside Capital,PLMVN62026121063516,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Ilmora,2142000.00,INR,credit,Quayside Capital,LTSFR52026121097348,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Vaishora,420080.00,INR,credit,Quayside Capital,643662,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Jorvanta,184670.00,INR,credit,Quayside Capital,STNCR52026121037095,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Orivanta,2153000.00,INR,credit,Quayside Capital,CMS7041517801,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Pravella,384680.00,INR,credit,Quayside Capital,LTSFR52026121026956,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Lumivara,326270.00,INR,credit,Quayside Capital,700223869695,INV 309,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Halcyra,236000.00,INR,credit,Quayside Capital,SLVMN62026121071711,,accept,normal
+TEST 08,test 8.pdf,2026-12-10,Kalystra,1126000.00,INR,credit,Quayside Capital,LTSFR52026121016585,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Yashmora,328630.00,INR,credit,Harbourline Consulting,CMS1434613096,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Krishmora,361670.00,INR,credit,Harbourline Consulting,860704,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Wyndelle,1281000.00,INR,credit,Harbourline Consulting,CMS8083522526,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Devashra,383500.00,INR,credit,Harbourline Consulting,010952959142,INV 873,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Bellomira,267000.00,INR,credit,Harbourline Consulting,597980433977,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Solvanta,2226000.00,INR,credit,Harbourline Consulting,HBLBR52026121720362,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Orivanta,2092000.00,INR,credit,Harbourline Consulting,034624,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Nimbora,1681000.00,INR,credit,Harbourline Consulting,NGTBN62026121790016,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Lakshora,596000.00,INR,credit,Harbourline Consulting,LTSFN62026121722136,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Ilmora,78470.00,INR,credit,Harbourline Consulting,CMS5808540485,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Tarangelle,522740.00,INR,credit,Harbourline Consulting,342426930102,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Sarovanta,215940.00,INR,credit,Harbourline Consulting,MERBR52026121793019,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Pravella,93860.21,INR,credit,Harbourline Consulting,DLTNN62026121733601,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Solvanta,292050.00,INR,credit,Harbourline Consulting,CMS6750486521,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-17,Indravelle,613824.95,INR,credit,Harbourline Consulting,628543751495,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Indravelle,473180.00,INR,credit,Harbourline Consulting,CMS2863518960,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Jorvanta,393530.00,INR,credit,Harbourline Consulting,CMS3225032708,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Lakshora,266680.00,INR,credit,Harbourline Consulting,LTSFN62026121892891,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Navarelle,315254.17,INR,credit,Harbourline Consulting,THNFR52026121853701,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Solvanta,1014200.74,INR,credit,Harbourline Consulting,LTSFR52026121875566,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Shaurika,174640.00,INR,credit,Harbourline Consulting,DLTNN62026121860400,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Meghvanta,926000.00,INR,credit,Harbourline Consulting,SLVMN62026121810648,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Lakshora,516250.00,INR,credit,Harbourline Consulting,084385,,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Indravelle,402970.00,INR,credit,Harbourline Consulting,382610347122,INV 667,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Nimbora,1828000.00,INR,credit,Harbourline Consulting,009683864046,INV 344,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Halcyra,1350000.00,INR,credit,Harbourline Consulting,053911045755,INV 506,accept,normal
+TEST 18,Harbourline_full_set.pdf,2026-12-18,Kalystra,1030000.00,INR,credit,Harbourline Consulting,799693365061,INV 337,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Navarelle,486160.00,INR,credit,Meridian Capital,760405424685,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Jorvanta,463740.00,INR,credit,Meridian Capital,NGTBN62026121029744,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Krishmora,30680.00,INR,credit,Meridian Capital,713936055049,INV 503,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Devashra,35255.42,INR,credit,Meridian Capital,PLMVN62026121043338,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Lakshora,1611198.00,INR,credit,Meridian Capital,CMS8771099644,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Wyndelle,368160.00,INR,credit,Meridian Capital,072056832660,INV 588,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Bellomira,364620.00,INR,credit,Meridian Capital,LTSFN62026121016480,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,Kestovar Finance,1828000.00,INR,credit,Meridian Capital,QUAYN62026121053971,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-11,Sarovanta,428930.00,INR,credit,Meridian Capital,047967252189,INV 689,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-11,Kalystra,328617.87,INR,credit,Meridian Capital,831294715029,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-11,Jorvanta,249000.00,INR,credit,Meridian Capital,LTSFN62026121165798,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-11,Zephrana,65490.00,INR,credit,Meridian Capital,CMS6345260645,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-11,Zephrana,11800.00,INR,credit,Meridian Capital,CMS6345260645,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-11,Ulvara,148308.01,INR,credit,Meridian Capital,ESTMN62026121159460,,accept,normal
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-11,Ulvara,148308.01,INR,credit,Meridian Capital,PLMVN62026121158450,,accept,normal
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Kestovar Housing,756200.00,INR,credit,Stonecrest Capital,DLTNN62026121667634,INV 400,accept,normal
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Zephrana,95950.00,INR,credit,Stonecrest Capital,PLMVN62026121681648,INV 401,accept,normal
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Kestovar Finance,682100.00,INR,credit,Stonecrest Capital,HBLBN62026121687900,INV 402,accept,normal
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Aravelle,385700.00,INR,credit,Stonecrest Capital,QUAYN62026121625657,INV 403,accept,normal
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Wyndelle,53200.00,INR,credit,Stonecrest Capital,STNCN62026121652954,INV 404,accept,normal
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Ilmora,570950.00,INR,credit,Stonecrest Capital,THNFN62026121637102,INV 406,accept,normal
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Shaurika,274550.00,INR,credit,Stonecrest Capital,QUAYN62026121632071,INV 407,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-06,Girivanta,322140.00,INR,credit,Silvermoor Capital,562528456186,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-06,Kestovar Finance,665000.00,INR,credit,Silvermoor Capital,THNFN62026120669814,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-06,Navarelle,376420.00,INR,credit,Silvermoor Capital,SLVMN62026120687477,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-06,Mirovanta,2294000.00,INR,credit,Silvermoor Capital,CMS6918044186,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-06,Brindavelle,449537.83,INR,credit,Silvermoor Capital,095631,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-06,Mirovanta,1250000.00,INR,credit,Silvermoor Capital,DLTNR52026120624385,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Vaishora,359310.00,INR,credit,Silvermoor Capital,546180,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Krishmora,674575.84,INR,credit,Silvermoor Capital,DLTNN62026120724664,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Brindavelle,95580.00,INR,credit,Silvermoor Capital,HBLBN62026120784852,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Bellomira,56674.85,INR,credit,Silvermoor Capital,THNFR52026120757978,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Ruvelle,316830.00,INR,credit,Silvermoor Capital,STNCN62026120749996,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Halcyra,2235000.00,INR,credit,Silvermoor Capital,557566055483,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Sarovanta,450000.00,INR,credit,Silvermoor Capital,MERBN62026120773608,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Kestovar Housing,10200000.00,INR,credit,Silvermoor Capital,QUAYR52026120795982,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-07,Drivanta,375000.00,INR,credit,Silvermoor Capital,LTSFN62026120739182,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-08,Lakshora,1403000.00,INR,credit,Silvermoor Capital,091016,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-08,Vaishora,81420.00,INR,credit,Silvermoor Capital,011593,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-08,Ruvelle,1875000.00,INR,credit,Silvermoor Capital,PLMVR52026120867471,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-08,Mirovanta,61950.00,INR,credit,Silvermoor Capital,ESTMR52026120852877,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-08,Brindavelle,1356000.00,INR,credit,Silvermoor Capital,CMS6627125204,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-09,Jorvanta,48970.00,INR,credit,Silvermoor Capital,THNFN62026120962695,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-09,Corvanta,1268000.00,INR,credit,Silvermoor Capital,MERBN62026120955183,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-09,Orivanta,1198579.67,INR,credit,Silvermoor Capital,PLMVN62026120955572,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-09,Kalystra,168150.00,INR,credit,Silvermoor Capital,CMS3022654908,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,Kestovar Finance,920000.00,INR,credit,Silvermoor Capital,STNCR52026121043059,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,Jadevale,379370.00,INR,credit,Silvermoor Capital,HBLBR52026121075535,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,Solvanta,169330.00,INR,credit,Silvermoor Capital,055939298170,INV 876,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,Mirovanta,393000.00,INR,credit,Silvermoor Capital,073037,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,Devashra,256650.00,INR,credit,Silvermoor Capital,CMS7860518376,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,Halcyra,358130.00,INR,credit,Silvermoor Capital,825753707308,,accept,normal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,Kestovar Housing,238950.00,INR,credit,Silvermoor Capital,SLVMR52026121026445,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-10,Drivanta,1680000.00,INR,credit,Silvermoor Capital,ESTMN62026121022515,INV 214,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-10,Bellomira,1612000.00,INR,credit,Silvermoor Capital,NGTBN62026121069676,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-11,Vaishora,1135917.97,INR,credit,Silvermoor Capital,CMS3768917760,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-11,Harvanta,62540.00,INR,credit,Silvermoor Capital,SLVMN62026121131782,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-11,Shaurika,1942000.00,INR,credit,Silvermoor Capital,CMS4431736751,,accept,superseded_corrected
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-11,Lumivara,1803950.37,INR,credit,Silvermoor Capital,056517,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-12,Yashmora,257830.00,INR,credit,Silvermoor Capital,120266279736,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-12,Jadevale,349870.00,INR,credit,Silvermoor Capital,198409937974,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-12,Girivanta,271642.69,INR,credit,Silvermoor Capital,900471848078,INV 264,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-12,Ilmora,1435000.00,INR,credit,Silvermoor Capital,439744025219,INV 533,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-12,Zephrana,560380.51,INR,credit,Silvermoor Capital,DLTNN62026121261375,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-12,Ulvara,1141912.53,INR,credit,Silvermoor Capital,CMS7916226249,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-13,Drivanta,1076169.17,INR,credit,Silvermoor Capital,DLTNN62026121394175,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-13,Jorvanta,54000.00,INR,credit,Silvermoor Capital,LTSFN62026121311352,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-13,Velmora Interiors,1606000.00,INR,credit,Silvermoor Capital,189064373562,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-13,Pravella,526280.00,INR,credit,Silvermoor Capital,HBLBR52026121350176,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-14,Drivanta,2263000.00,INR,credit,Silvermoor Capital,CMS5995587492,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-15,Pravella,309000.00,INR,credit,Silvermoor Capital,QUAYN62026121574242,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-15,Nimbora,28320.00,INR,credit,Silvermoor Capital,085384634938,INV 655,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-16,Zenkora,1390000.00,INR,credit,Silvermoor Capital,DLTNN62026121647692,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-17,Bellomira,395890.00,INR,credit,Silvermoor Capital,DLTNN62026121741181,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-17,Brindavelle,283200.00,INR,credit,Silvermoor Capital,STNCR52026121794993,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-18,Shaurika,338660.00,INR,credit,Silvermoor Capital,PLMVN62026121838513,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-19,Navarelle,697960.86,INR,credit,Silvermoor Capital,THNFN62026121940782,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-19,Kalystra,129613.89,INR,credit,Silvermoor Capital,CMS6173922638,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-20,Nimbora,793024.76,INR,credit,Silvermoor Capital,ESTMN62026122085696,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-20,Yashmora,144000.00,INR,credit,Silvermoor Capital,STNCN62026122019198,,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-20,Ruvelle,355000.00,INR,credit,Silvermoor Capital,098647894018,INV 891,accept,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-20,Vaishora,277890.00,INR,credit,Silvermoor Capital,079955,,accept,normal
+TEST 12,scan0042.pdf,2026-12-12,Indravelle,183490.00,INR,credit,Quayside Dotcom,491805350191,,accept,normal
+TEST 12,scan0042.pdf,2026-12-12,Girivanta,42480.00,INR,credit,Quayside Dotcom,SLVMN62026121246842,,accept,normal
+TEST 12,scan0042.pdf,2026-12-12,Mirovanta,460200.00,INR,credit,Quayside Dotcom,PLMVN62026121241524,,accept,normal
+TEST 12,scan0042.pdf,2026-12-13,Kestovar Finance,1879000.00,INR,credit,Quayside Dotcom,LTSFN62026121333656,INV 214,accept,normal
+TEST 12,scan0042.pdf,2026-12-14,Aravelle,87320.00,INR,credit,Quayside Dotcom,DLTNN62026121422459,,accept,normal
+TEST 12,scan0042.pdf,2026-12-14,Mirovanta,144000.00,INR,credit,Quayside Dotcom,THNFN62026121426440,,accept,normal
+TEST 12,scan0042.pdf,2026-12-14,Velmora Interiors,262550.00,INR,credit,Quayside Dotcom,CMS5360661324,,accept,normal
+TEST 12,scan0042.pdf,2026-12-14,Zephrana,1575000.00,INR,credit,Quayside Dotcom,079951,,accept,normal
+TEST 12,scan0042.pdf,2026-12-14,Lakshora,1753000.00,INR,credit,Quayside Dotcom,077257550900,INV 943,accept,normal
+TEST 12,scan0042.pdf,2026-12-14,Velmora Interiors,136290.00,INR,credit,Quayside Dotcom,035297507773,,accept,normal
+TEST 03,Test 3.pdf,2026-12-04,Ulvara,356360.00,INR,credit,Meridian Dotcom,775003,,review,total_mismatch
+TEST 03,Test 3.pdf,2026-12-05,Ruvelle,211810.00,INR,credit,Meridian Dotcom,024886193073,INV 314,review,total_mismatch
+TEST 03,Test 3.pdf,2026-12-05,Jadevale,2176000.00,INR,credit,Meridian Dotcom,STNCR52026120534728,,review,total_mismatch
+TEST 03,Test 3.pdf,2026-12-05,Zenkora,400020.00,INR,credit,Meridian Dotcom,STNCN62026120532982,,review,total_mismatch
+TEST 03,Test 3.pdf,2026-12-05,,557000.00,INR,credit,Meridian Dotcom,THNFN62026120590044,,review,total_mismatch
+TEST 03,Test 3.pdf,2026-12-05,Meghvanta,,INR,credit,Lotusfield Capital,028400198152,INV 414,review,masked_amount
+TEST 04,Test 4.pdf,2026-12-07,Tulvana,236000.00,INR,credit,Eastmere Capital,DLTNN62026120761166,INV 118,review,different_account;multi_invoice_split
+TEST 04,Test 4.pdf,2026-12-07,Tulvana,354000.00,INR,credit,Eastmere Capital,DLTNN62026120761166,INV 121,review,different_account;multi_invoice_split
+TEST 04,Test 4.pdf,2026-12-07,,300000.00,INR,credit,Silvermoor Capital,,,review,payer_not_visible;approximate_amount
+TEST 08,test 8.pdf,2026-12-10,Brindavelle,799000.00,INR,credit,Quayside Capital,DLTNR52026121072718,,review,normal
+TEST 19,Cheque_register.pdf,2026-12-18,Pravella,103000.00,INR,credit,Stonecrest Interiors,076417,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-18,Ruvelle,280500.00,INR,credit,Stonecrest Interiors,315462,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-18,Corvanta,161000.00,INR,credit,Stonecrest Interiors,676519,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-19,Jadevale,116000.00,INR,credit,Stonecrest Interiors,030588,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-19,Bellomira,203500.00,INR,credit,Stonecrest Interiors,966636,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-19,Solvanta,309500.00,INR,credit,Stonecrest Interiors,570487,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-20,Meghvanta,222000.00,INR,credit,Stonecrest Interiors,272745,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-20,Tarangelle,341000.00,INR,credit,Stonecrest Interiors,855509,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-20,Girivanta,191000.00,INR,credit,Stonecrest Interiors,090385,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-21,Zenkora,278500.00,INR,credit,Stonecrest Interiors,495423,,review,cheque_uncleared
+TEST 19,Cheque_register.pdf,2026-12-21,Krishmora,86000.00,INR,credit,Stonecrest Interiors,268320,,review,cheque_uncleared
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-10,Tesselyn,250000.00,AED,credit,Crescent Llc,CGB9834190,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-11,Zahravelle,765118.23,AED,credit,Crescent Llc,CGB1131709,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-12,Marovell,365966.64,AED,credit,Crescent Llc,CGB9054659,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-12,Marovell,165687.48,AED,credit,Crescent Llc,CGB5743890,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-12,Tesselyn,643000.00,AED,credit,Crescent Llc,CGB4819507,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-13,Zahravelle,246123.35,AED,credit,Crescent Llc,CGB5381296,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-13,Marovell,745332.12,AED,credit,Crescent Llc,CGB9272432,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-14,Tesselyn,544000.00,AED,credit,Crescent Llc,CGB6195734,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-14,Zahravelle,429000.00,AED,credit,Crescent Llc,CGB6040148,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 13,Crescent_Gulf_Dubai_Dec.pdf,2026-12-14,Tesselyn,332250.66,AED,credit,Crescent Llc,CGB7036427,,review,fx_aed;dr_balance_fx;total_mismatch
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Bellomira,1694000.00,INR,credit,Deltanova Capital,LTSFN62026121622527,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Tulvana,463150.00,INR,credit,Deltanova Capital,HBLBN62026121664495,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Halcyra,1466000.00,INR,credit,Deltanova Capital,LTSFN62026121649303,,review,unknown_builder
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Velmora Interiors,483210.00,INR,credit,Deltanova Capital,ESTMR52026121674071,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Sarovanta,41890.00,INR,credit,Deltanova Capital,CMS3114042361,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Harvanta,1263000.00,INR,credit,Deltanova Capital,715323279474,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Zenkora,1782000.00,INR,credit,Deltanova Capital,046297,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-16,Kalystra,409460.00,INR,credit,Deltanova Capital,861508617214,INV 765,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Jorvanta,304440.00,INR,credit,Deltanova Capital,,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Velmora Estates,1497047.46,INR,credit,Deltanova Capital,CMS9861211316,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Vaishora,809000.00,INR,credit,Deltanova Capital,064050116598,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Bellomira,500910.00,INR,credit,Deltanova Capital,CMS5025925654,,review,unknown_builder
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Tulvana,1326000.00,INR,credit,Deltanova Capital,633558835105,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Orivanta,368000.00,INR,credit,Deltanova Capital,CMS2717438487,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Drivanta,1108000.00,INR,credit,Deltanova Capital,609730216526,,review,watermark_180deg
+TEST 17,Deltanova_Capital_17Dec.pdf,2026-12-17,Yashmora,138060.00,INR,credit,Deltanova Capital,043293489927,,review,watermark_180deg
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Navarelle,456070.00,INR,credit,Eastmere Consulting,CMS6488285729,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Zephrana,529230.00,INR,credit,Eastmere Consulting,DLTNR52026121375151,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Meghvanta,1950000.00,INR,credit,Eastmere Consulting,STNCR52026121359322,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Corvanta,427160.90,INR,credit,Eastmere Consulting,CMS3508472387,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Solvanta,1626531.35,INR,credit,Eastmere Consulting,025590222977,INV 784,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Corvanta,284970.00,INR,credit,Eastmere Consulting,NGTBR52026121387870,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,,1495088.05,INR,credit,Eastmere Consulting,HBLBN62026121399335,,review,unknown_builder
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Krishmora,2218000.00,INR,credit,Eastmere Consulting,PLMVN62026121350018,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Corvanta,296770.00,INR,credit,Eastmere Consulting,QUAYN62026121398119,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-14,Krishmora,281000.00,INR,credit,Eastmere Consulting,PLMVN62026121350018,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-14,Drivanta,898000.00,INR,credit,Eastmere Consulting,LTSFN62026121471786,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-14,Harvanta,38350.00,INR,credit,Eastmere Consulting,SLVMN62026121434551,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-15,Jorvanta,246030.00,INR,credit,Eastmere Consulting,ESTMN62026121564576,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-15,Nimbora,,INR,credit,Eastmere Consulting,STNCN62026121580349,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-15,Lakshora,130390.00,INR,credit,Eastmere Consulting,STNCN62026121567282,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-15,Tulvana,109740.00,INR,credit,Eastmere Consulting,CMS1776039972,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-15,Ulvara,1580000.00,INR,credit,Eastmere Consulting,DLTNR52026121567378,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-15,Aravelle,205910.90,INR,credit,Eastmere Consulting,MERBN62026121543556,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-15,Solvanta,14750.00,INR,credit,Eastmere Consulting,NGTBN62026121525006,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-16,Lumivara,1528000.00,INR,credit,Eastmere Consulting,CMS8617641157,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-16,Girivanta,1317692.31,INR,credit,Eastmere Consulting,NGTBN62026121655126,INV 214,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-16,Zephrana,205320.00,INR,credit,Eastmere Consulting,879522907777,INV 214,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-16,Velmora Interiors,644000.00,INR,credit,Eastmere Consulting,PLMVN62026121620534,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-16,Vaishora,331000.90,INR,credit,Eastmere Consulting,THNFN62026121612573,,review,old_format_noise
+TEST 15,EASTMERE_PRINT.pdf,2026-12-16,Ruvelle,106790.00,INR,credit,Eastmere Consulting,940094923899,,review,old_format_noise
+TEST 13,Eastmere_Capital_14-12-2026.pdf,,,,INR,unknown,Eastmere Capital,,,review,unreadable_scan
+TEST 11,IMG_20261213_104512.pdf,2026-12-12,Shaurika,204438.26,INR,credit,Northgate Consulting,210481,,review,normal
+TEST 11,IMG_20261213_104512.pdf,2026-12-12,Orivanta,1551864.79,INR,credit,Northgate Consulting,300502977574,,review,unknown_builder
+TEST 11,IMG_20261213_104512.pdf,2026-12-12,Tulvana,860000.00,INR,credit,Northgate Consulting,PLMVN62026121254771,INV 214,review,normal
+TEST 11,IMG_20261213_104512.pdf,2026-12-12,Solvanta,674000.00,INR,credit,Northgate Consulting,720453316188,,review,normal
+TEST 11,IMG_20261213_104512.pdf,2026-12-12,Sarovanta,385270.00,INR,credit,Northgate Consulting,PLMVN62026121261205,,review,normal
+TEST 11,IMG_20261213_104512.pdf,2026-12-12,Kestovar Housing,978000.00,INR,credit,Northgate Consulting,050701,,review,blue_stamp
+TEST 11,IMG_20261213_104512.pdf,2026-12-13,Ulvara,276120.00,INR,credit,Northgate Consulting,NGTBN62026121326524,,review,normal
+TEST 11,IMG_20261213_104512.pdf,2026-12-13,Shaurika,1020000.00,INR,credit,Northgate Consulting,063392,,review,normal
+TEST 11,IMG_20261213_104512.pdf,2026-12-13,Velmora Estates,29500.00,INR,credit,Northgate Consulting,HBLBN62026121394924,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Ulvara,1776000.00,INR,credit,Lotusfield Capital,STNCN62026121432223,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Vaishora,260780.00,INR,credit,Lotusfield Capital,543442531201,INV 819,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Meghvanta,309750.00,INR,credit,Lotusfield Capital,082228498073,INV 118,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Ulvara,1454339.27,INR,credit,Lotusfield Capital,003590855479,INV 145,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Shaurika,202226.18,INR,credit,Lotusfield Capital,ESTMN62026121441320,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Krishmora,393530.00,INR,credit,Lotusfield Capital,PLMVR52026121474889,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Ruvelle,152220.00,INR,credit,Lotusfield Capital,PLMVN62026121517591,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Bellomira,468460.00,INR,credit,Lotusfield Capital,MERBN62026121521331,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Brindavelle,164610.00,INR,credit,Lotusfield Capital,059971816473,INV 326,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Aravelle,763215.24,INR,credit,Lotusfield Capital,844465370500,INV 943,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Girivanta,7080.00,INR,credit,Lotusfield Capital,SLVMN62026121591412,INV 214,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,,257000.00,INR,credit,Lotusfield Capital,DLTNN62026121583263,INV 214,review,unknown_builder
+TEST 14,Lotusfield_combined.pdf,2026-12-15,,193520.00,INR,credit,Lotusfield Capital,MERBR52026121577941,,review,unknown_builder
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Ilmora,839000.00,INR,credit,Lotusfield Interiors,064088621547,INV 586,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Velmora Estates,154580.00,INR,credit,Lotusfield Interiors,LTSFR52026121494893,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Zenkora,76110.00,INR,credit,Lotusfield Interiors,083243631847,INV 906,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Girivanta,2221000.00,INR,credit,Lotusfield Interiors,015881819063,INV 795,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Ruvelle,943500.92,INR,credit,Lotusfield Interiors,DLTNN62026121429425,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-14,,467870.00,INR,credit,Lotusfield Interiors,DLTNN62026121433745,,review,unknown_builder
+TEST 14,Lotusfield_combined.pdf,2026-12-14,Navarelle,1243938.41,INR,credit,Lotusfield Interiors,CMS6428942987,,review,unknown_builder
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Pravella,1067792.08,INR,credit,Lotusfield Interiors,PLMVN62026121520229,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Kalystra,79624.80,INR,credit,Lotusfield Interiors,078154,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Meghvanta,243000.00,INR,credit,Lotusfield Interiors,003778,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,,208860.00,INR,credit,Lotusfield Interiors,CMS4683504061,,review,unknown_builder
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Tarangelle,1446000.00,INR,credit,Lotusfield Interiors,PLMVR52026121586303,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Velmora Estates,136290.00,INR,credit,Lotusfield Interiors,CMS1059813417,,review,normal
+TEST 14,Lotusfield_combined.pdf,2026-12-15,Tulvana,46020.00,INR,credit,Lotusfield Interiors,PLMVR52026121524932,,review,unknown_builder
+TEST 09,Meridian_Capital_11-12-2026.pdf,2026-12-10,,2166000.00,INR,credit,Meridian Capital,HBLBN62026121033962,,review,unknown_builder
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-08,Yashmora,280250.00,INR,credit,Silvermoor Capital,640320191722,,review,unknown_builder
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-10,,379000.00,INR,credit,Silvermoor Capital,STNCN62026121085893,,review,unknown_builder
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-16,Vaishora,1536000.00,INR,credit,Silvermoor Capital,633864900639,,review,normal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-19,Lumivara,247000.00,INR,credit,Silvermoor Capital,PLMVN62026121910485,,review,reversal
+TEST 20,Silvermoor_Capital_revised.pdf,2026-12-20,Lakshora,598000.00,INR,credit,Silvermoor Capital,NGTBR52026122093322,,review,unknown_builder
+TEST 12,scan0042.pdf,2026-12-14,,68000.00,INR,credit,Quayside Dotcom,MERBN62026121415379,,review,unknown_builder
+TEST 15,EASTMERE_PRINT.pdf,2026-12-13,Kestovar Housing,170000.00,INR,credit,Eastmere Consulting,494255269416,,accept,old_format_noise
+TEST 01,Test 1.pdf,2026-12-01,,207090.00,INR,debit,Northgate Capital,ACH645568,,exclude,debit_salary
+TEST 02,Test 2.pdf,2026-12-09,,208000.00,AED,debit,Crescent Gulf Dubai,000705,,exclude,outward_clearing_cheque
+TEST 04,Test 4.pdf,,Halcyra,700000.00,INR,credit,Silvermoor Capital,,,exclude,future_promise
+TEST 05,Test 5.pdf,2026-12-01,Sarovanta,1216000.00,INR,credit,Northgate Capital,940557616987,INV 988,exclude,dup_quoted_mail
+TEST 06,test 6.pdf,2026-12-08,Sarovanta,96760.00,INR,credit,Palmvale Consulting,NGTBN62026120886210,,exclude,dup_internal
+TEST 10,Silvermoor_Capital_06-12Dec.pdf,2026-12-11,Shaurika,1933000.00,INR,credit,Silvermoor Capital,CMS4431736751,,exclude,superseded_old
+TEST 12,Meridian_stmt_rescan.pdf,2026-12-10,Navarelle,486160.00,INR,credit,Meridian Capital,760405424685,,exclude,rescan_dup
+TEST 16,Payment_advices_16_Dec.pdf,2026-12-16,Devashra,794200.00,INR,credit,Stonecrest Capital,,INV 405,exclude,future_scheduled_advice
+TEST 19,Cheque_register.pdf,2026-12-19,Harvanta,124000.00,INR,credit,Stonecrest Interiors,008197,,exclude,returned_cheque

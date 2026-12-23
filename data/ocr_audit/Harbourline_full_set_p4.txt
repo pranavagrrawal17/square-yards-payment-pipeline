@@ -1,0 +1,27 @@
+HARBOURLINE BANK                                         SAMPLE, NOT A REAL BANK
+Date         Narration                                                     Chq./Ref.No.                     Value Dt Withdrawal Amt. Deposit Amt. Closing Balance
+18/12/26       COURIER CHARGES SAMPLE POST SAL757490           SAL757490                            18/12/26              3,06,210.00                            1,72,17,380.07
+18/12/26      INF/INFT/053911045755/BLUEQUARRY INFRATECH      053911045755                    18/12/26                            13,50,000.00      1,85,67,380.07
+LLP/INV 506
+
+18/12/26      OWN TRF FROM SAMPLE YARDS CAPITAL                OTR541820                         18/12/26                                2,00,000.00      1,87,67,380.07
+
+18/12/26      NEFT RETURN-SLVMN62026121854416-ACCOUNT       SLVMN62026121854416          18/12/26                                   55,000.00      1,88,22,380.07
+CLOSED
+
+18/12/26      SALARY TRANSFER BATCH VND991251                    VND991251                          18/12/26             2,92,050.00                           1,85,30,330.07
+
+18/12/26       INF/INFT/799693365061/KALY STRA ESTATES               799693365061                        18/12/26                                  10,30,000.00       1,95,60,330.07
+PRIV/INV 337
+
+Debit count                         8
+
+Debit total                            14,00,070.00
+
+Credit count                      30
+
+Credit total                           1,99,83,390.07
+
+Closing balance              1,95,60,330.07
+
+Page 2 Invented data for a practice project.

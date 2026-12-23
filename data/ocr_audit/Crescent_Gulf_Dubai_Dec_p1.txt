@@ -1,0 +1,56 @@
+CRESCENT GULF BANK                                       SAMPLE, NOT A REAL BANK
+Account name                  SAMPLE YARDS LLC
+Account number                XXXXXXXX0000 (sample)
+Statement period               10-12-2026 to 14-12-2026
+Currency                          AED
+Opening balance             9,912,300.00 Dr
+| Date               Transaction Details                                                         Reference                           Debit              Credit                    Balance |
+10-12-2026       Inward Remittance FUND TRANSFER REF CGB9834190           CGB9834190                                     250,000.00           9,662,300.00 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+TESSELYN REAL ESTATE L.L.C PO BOX 0000 SAMPLE CITY
+/PURPOSE COMMISSION UNITS 0011 0012 0015
+11-12-2026      Inward Remittance FUND TRANSFER REF CGB1131709           CGB1131709                                   765,118.23          8,897,181.77 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+ZAHRAVELLE PROPERTIES L.L.C PO BOX 0000 SAMPLE
+CITY /PURPOSE COMMISSION UNITS 0011 0012 0015
+12-12-2026      Inward Remittance FUND TRANSFER REF CGB9054659           CGB9054659                                    365,966.64          8,531,215.13 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+MAROVELL HOMES L.L.C PO BOX 0000 SAMPLE CITY
+/PURPOSE COMMISSION UNITS 0011 0012 0015
+12-12-2026      Inward Remittance FUND TRANSFER REF CGB5743890           CGB5743890                                     165,687.48           8,365,527.65 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+MAROVELL HOMES L.L.C PO BOX 0000 SAMPLE CITY
+/PURPOSE COMMISSION UNITS 0011 0012 0015
+12-12-2026       Inward Remittance FUND TRANSFER REF CGB4819507            CGB4819507                                       643,000.00           7,722,527.65 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+TESSELYN REAL ESTATE L.L.C PO BOX 0000 SAMPLE CITY
+/PURPOSE COMMISSION UNITS 0011 0012 0015                                                                                 |
+12-12-2026      SALARY TRANSFER BATCH CHG196683                            CHG196683                 162,840.00                              7,885 ,367.65 Dr
+13-12-2026       Inward Remittance FUND TRANSFER REF CGB5381296            CGB5381296                                     246,123.35           7,639,244.30 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+ZAHRAVELLE PROPERTIES L.L.C PO BOX 0000 SAMPLE
+CITY /PURPOSE COMMISSION UNITS 0011 0012 0015
+13-12-2026      Inward Remittance FUND TRANSFER REF CGB9272432           CGB9272432                                    745,332.12          6,893,912.18 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+MAROVELL HOMES L.L.C PO BOX 0000 SAMPLE CITY
+/PURPOSE COMMISSION UNITS 0011 0012 0015
+13-12-2026       TDS PAYMENT CHALLAN 280 SAL193423                             SAL193423                    12,980.00                                6,906,892.18 Dr
+14-12-2026      Inward Remittance FUND TRANSFER REF CGB6195734           CGB6195734                                    544,000.00          6,362,892.18 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+TESSELYN REAL ESTATE L.L.C PO BOX 0000 SAMPLE CITY
+/PURPOSE COMMISSION UNITS 0011 0012 0015
+14-12-2026      Inward Remittance FUND TRANSFER REF CGB6040148           CGB6040148                                   429,000.00          5,933,892.18 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+ZAHRAVELLE PROPERTIES L.L.C PO BOX 0000 SAMPLE
+CITY /PURPOSE COMMISSION UNITS 0011 0012 0015
+14-12-2026      Inward Remittance FUND TRANSFER REF CGB7036427           CGB7036427                            |      332,250.66          5,601,641.52 Dr
+/BENEFICIARY SAMPLE YARDS LLC /ORDERING CUSTOMER
+TESSELYN REAL ESTATE L.L.C PO BOX 0000 SAMPLE CITY
+/PURPOSE COMMISSION UNITS 0011 0012 0015
+14-12-2026      COURIER CHARGES SAMPLE POST CHG359284                  CHG359284                 128,030.00                               5,729,671.52 Dr
+Debit count                         3
+Debit total                            303,850.00
+Credit count                      11
+Credit total                        4,537,678.48
+Closing balance              5,678,471.52 Dr
+Page 1 Invented data for a practice project.

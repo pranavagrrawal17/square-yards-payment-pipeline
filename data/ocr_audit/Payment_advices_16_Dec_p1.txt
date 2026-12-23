@@ -1,0 +1,41 @@
+KESTOVAR HOUSING FINANCE LTD                                                       PAYMENT ADVICE
+We have credited the amount below to your Stonecrest Bank account (Capital).
+To                                    SAMPLE YARDS
+Date                                 16-12-2026
+UTR                                 DLTNN62026121667634
+Invoice                              INV 400
+Gross amount                  7,96 ,000.00
+Less TDS at 5%                  39,800.00
+Net amount paid                7,56 ,200.00
+This is a system generated advice.
+ZEPHRANA CAPITAL SERVICES PRIVATE LIMITED                                        PAYMENT ADVICE
+We have credited the amount below to your Stonecrest Bank account (Capital).
+To                                 SAMPLE YARDS
+Date                                 16-12-2026
+UTR                                 PLMVN62026121681648
+Invoice                              INV 401
+Gross amount                    1,01,000.00
+Less TDS at 5%                  5,050.00
+Net amount paid                95,950.00
+This is a system generated advice.
+KESTOVAR FINANCE LIMITED                                                                   PAYMENT ADVICE
+We have credited the amount below to your Stonecrest Bank account (Capital).
+To                                 SAMPLE YARDS
+Date                                 16-12-2026
+UTR                                 HBLBN62026121687900
+Invoice                                INV 402
+Gross amount                  7,18,000.00
+Less TDS at 5%                  35,900.00
+Net amount paid                6,82,100.00
+This is a system generated advice.
+ARAVELLE ESTATES PRIVATE LIMITED                                                   PAYMENT ADVICE
+We have credited the amount below to your Stonecrest Bank account (Capital).
+To                                 SAMPLE YARDS
+Date                                 16-12-2026
+UTR                                 QUAYN62026121625657
+Invoice                              INV 403
+Gross amount                    4,06,000.00
+Less TDS at 5%                  20,300.00
+Net amount paid                 3,85,700.00
+This is a system generated advice.
+Page 1 SAMPLE, NOT REAL. Invented data for a practice project.

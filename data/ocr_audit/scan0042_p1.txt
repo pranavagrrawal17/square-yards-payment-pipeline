@@ -1,0 +1,57 @@
+Account name                  SAMPLE YARDS DOTCOM
+
+Account number                XXXXXXXX0000 (sample)
+
+Statement period              12/12/2026 to 14/12/2026
+
+Currency                           INR
+
+Opening balance              9,41,300.00
+
+12/12/2026        NEFT CHARGES INCL GST VND147849                                      VND147849                               3,97,660.00                               5,43,640.00
+
+12/12/2026      IMPS-491805350191-INDRAVELLE BUILDCON L-UNIT              491805350191                                       1,83,490.00      7,27,130.00
+BOOKING FEE
+
+12/12/2026        NEFT-SLVMN62026121246842-GIRIVANTA INFRA                       SLVMN62026121246842                                      42,480.00        7,69,610.00
+LLP-BROKERAGE NOV26
+
+12/12/2026      NEFT INWARD PLMVN62026121241524 MIROVANTA REALTY     PLMVN62026121241524                     4,60,200.00     12,29,810.00
+PVT LTD
+
+13/12/2026       NEFT-LTSFN62026121333656-KESTOVAR FINANCE                  LTSFN62026121333656   18,79,000.00     31,08,810.00
+LIMITED-INV 214
+
+13/12/2026        GST PAYMENT CHALLAN NOV26 VND611087                            VND611087      27,730.00                            30,81,080.00
+
+14/12/2026      NEFT-MERBN62026121415379-PELLORIN BUILDCON PVT LTD MERBN62026121415379                            68,000.00 |   31,49,080.00
+
+14/12/2026       NEFT INWARD DLTNN62026121422459 ARAVELLE ESTATES      DLTNN62026121422459                                 87,320.00     32,36,400.00
+PRIV
+
+14/12/2026        GST PAYMENT CHALLAN NOV26 VND452931                             VND452931                                  56,640.00                             31,79,760.00
+
+14/12/2026        NEFT-THNFN62026121426440-MIROVANTA REALTY PVT            THNFN62026121426440     1,44,000.00      33,23, 760.00
+LTD-FINAL BILL
+
+14/12/2026      CMS/CMS5360661324/VELMORA INTERIORS LLP                   CMS5360661324                                      2,62,550.00     35,86,310.00
+
+14/12/2026       BY CLG 079951 ZEPHRANA CAPITAL SERVICES PRIVATE          079951                                                    15,75,000.00     51,61,310.00
+LIMITED
+
+14/12/2026        INF/INFT/077257550900/LAKSHORA HABITAT PRIVATE               077257550900                                               17,53,000.00      69,14,310.00
+LIMITED/INV 943
+
+14/12/2026      INF/INFT/035297507773/VELMORA INTERIORS LLP/INV 706      035297507773                                      1,36,290.00 |   70,50,600.00
+
+Debit count                         3
+
+Debit total                            4,82,030.00
+
+Credit count                      11
+
+Credit total                          65,91,330.00
+
+Closing balance              70,50,600.00
+
+Page 1 Invented data for a practice project.
