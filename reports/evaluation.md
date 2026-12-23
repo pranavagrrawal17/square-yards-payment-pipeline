@@ -1,5 +1,7 @@
 # Evaluation Report — Builder Payment Extraction Pipeline
 
+> **Independence note:** Because `labels/ground_truth.csv` was seeded from pipeline output and manually corrected against source PDFs/previews (see [`labels/README.md`](../labels/README.md)), **the accuracy figure below is not independent** and is not presented as a blind benchmark headline.
+
 ## Summary
 
 - **Accepted rows (`Payments.csv`):** 229. On the labelled ground truth, 0 accepted rows were wrong.

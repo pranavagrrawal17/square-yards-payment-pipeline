@@ -235,6 +235,8 @@ def run_evaluation(
     lines = [
         "# Evaluation Report — Builder Payment Extraction Pipeline",
         "",
+        "> **Independence note:** Because `labels/ground_truth.csv` was seeded from pipeline output and manually corrected against source PDFs/previews (see [`labels/README.md`](../labels/README.md)), **the accuracy figure below is not independent** and is not presented as a blind benchmark headline.",
+        "",
         "## Summary",
         "",
         f"- **Accepted rows (`Payments.csv`):** {len(pay_rows)}. On the labelled ground truth, {len(auto_accept_errors)} accepted rows were wrong.",
