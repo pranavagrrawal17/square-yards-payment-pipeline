@@ -1,5 +1,53 @@
 # Builder Payment Receipt Extraction Pipeline
 
+## Start here
+
+Read these three files first:
+1. [`outputs/Payments.csv`](outputs/Payments.csv) — accepted builder payment receipts (229 rows).
+2. [`reports/evaluation.md`](reports/evaluation.md) — per-field precision/recall, misses, false positives, and trap checks.
+3. [`LIMITATIONS.md`](LIMITATIONS.md) — what failed, what needs human review, and known limitations.
+
+### Input layout
+
+> Raw PDFs are not included in this repository for privacy, so reviewers must supply them locally to reproduce the results.
+
+```text
+inputs/
+├── mails/                                # 20 Gmail-printed PDFs (Test 1 to Test 20)
+│   └── *.pdf                             # Any filename works if [TEST XX] is in the subject (or digits in the filename)
+└── attachments/                          # 14 scanned PDFs for Tests 9 to 20 (exact names from src/config.py)
+    ├── Meridian_Capital_11-12-2026.pdf   # TEST 09
+    ├── Silvermoor_Capital_06-12Dec.pdf   # TEST 10
+    ├── IMG_20261213_104512.pdf           # TEST 11
+    ├── Meridian_stmt_rescan.pdf          # TEST 12
+    ├── scan0042.pdf                      # TEST 12
+    ├── Eastmere_Capital_14-12-2026.pdf   # TEST 13
+    ├── Crescent_Gulf_Dubai_Dec.pdf       # TEST 13
+    ├── Lotusfield_combined.pdf           # TEST 14
+    ├── EASTMERE_PRINT.pdf                # TEST 15
+    ├── Payment_advices_16_Dec.pdf        # TEST 16
+    ├── Deltanova_Capital_17Dec.pdf       # TEST 17
+    ├── Harbourline_full_set.pdf          # TEST 18
+    ├── Cheque_register.pdf               # TEST 19
+    └── Silvermoor_Capital_revised.pdf    # TEST 20
+```
+
+Unlisted attachment filenames are also accepted via content-based auto-detection in `src/extract_scan.py`, though using the names above reproduces the exact `source_test` labels and `record_id` prefixes in `outputs/`.
+
+### How to run
+
+```bash
+# Run the full pipeline (rebuilds outputs/ atomically only if the run succeeds)
+.venv/bin/python -m src.pipeline --fresh
+
+# Verify reproducibility into a temporary folder without modifying outputs/
+.venv/bin/python scripts/check_reproduce.py
+```
+
+The full run takes **more than 5 minutes on a normal laptop** (300 dpi grayscale rendering + Tesseract OCR across 22 scanned pages + targeted cell-OCR rescue) and prints live progress for each mail and attachment PDF. If either input folder is missing or empty, it exits non-zero without touching `outputs/`.
+
+---
+
 An offline, auditable, production-style pipeline that extracts builder payment receipts from Gmail-printed operations emails (`Test 01–08`, `Test 12` body) and scanned PDF attachments (`Test 09–20`, 14 PDFs / 22 pages), normalizes Indian & multi-currency formats, verifies running balances and stated totals, catches duplicates/corrections/supersessions, and routes uncertain rows to a human **Review** queue with cropped source-image evidence — writing idempotently to a 5-tab CSV mirror and (optionally) Google Sheets.
 
 > **Core design principle:** Never guess or fabricate a value. Prefer a flagged `review` row with a cropped image of the source document over a wrong automatic entry in `Payments`.
