@@ -65,7 +65,7 @@ An offline, auditable, production-style pipeline that extracts builder payment r
 
 ```text
   inputs/mails/*.pdf (20)                    inputs/attachments/*.pdf (14, 22 pages)
-  (copied from sq/)                          (mapped from abc/)
+  (user-supplied Gmail PDFs)                 (user-supplied scanned PDFs)
            │                                                  │
            ▼                                                  ▼
    pdftotext -layout                               PyMuPDF 300 dpi grayscale
@@ -114,18 +114,31 @@ An offline, auditable, production-style pipeline that extracts builder payment r
 ## Quick Start (One Command)
 
 ### Prerequisites
-- Python 3.11+ with `.venv` created from `requirements.txt`
-- Local offline binaries: `poppler` (`pdftotext`, `pdftoppm`, `pdfimages`) and `tesseract` (`eng`, `osd`)
+- Python 3.11+ with a virtual environment created from `requirements.txt`
+- Local offline binaries on `PATH`: **Tesseract OCR** (`eng`, `osd`) and **Poppler** (`pdftotext`, `pdftoppm`, `pdfimages`)
+  - Optional env var overrides: `TESSERACT_BIN`, `PDFTOTEXT_BIN`, `PDFIMAGES_BIN`, `PDFTOPPM_BIN`
+
+**Install system tools:**
+- **macOS (Homebrew):**
+  ```bash
+  brew install tesseract poppler
+  ```
+- **Linux (Debian / Ubuntu):**
+  ```bash
+  sudo apt-get update && sudo apt-get install -y tesseract-ocr poppler-utils
+  ```
+- **Windows:**
+  Install Tesseract (e.g., UB Mannheim build) and Poppler for Windows, and add both `bin` folders to your system `PATH` (or set `TESSERACT_BIN` / `PDFTOTEXT_BIN` / `PDFIMAGES_BIN` / `PDFTOPPM_BIN`).
 
 ```bash
-# Install system tools on macOS (already installed in this environment)
-brew install tesseract poppler
-
 # Install Python dependencies
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 
-# Run the full end-to-end extraction pipeline (one command)
+# Verify reproducibility (runs into a temp folder and compares against outputs/)
+.venv/bin/python scripts/check_reproduce.py
+
+# Run the full end-to-end extraction pipeline (writes outputs/ atomically on success)
 .venv/bin/python -m src.pipeline --fresh
 
 # Run idempotent upsert mode (re-running will NOT duplicate rows)
@@ -211,7 +224,7 @@ Writes are **idempotent**: local CSVs upsert by `record_id`, and each Google She
 
 - **Offline privacy:** All PDF parsing and Tesseract OCR run strictly locally; no bank statements or email contents are sent to any external API.
 - **Receiving accounts vs. payers:** Headers such as `Northgate Capital`, `Silvermoor Capital`, `Sample Yards Capital`, etc., are treated as our receiving accounts, never as builders.
-- **Originals preserved:** `sq/` and `abc/` remain untouched; inputs are staged in `inputs/mails/` and `inputs/attachments/` using the attachment names referenced in the cover notes.
+- **Raw inputs excluded:** Source mail and attachment PDFs are kept out of version control for privacy and placed locally under `inputs/mails/` and `inputs/attachments/` when reproducing runs.
 - **Audit trail:** Every OCR'd page's raw Tesseract output is saved to `data/ocr_audit/`, and every Review row gets a visual crop in `data/review_crops/`.
 - **Amounts & TDS:** For Payment Advices (`Test 16`), **Net amount paid** (actual bank credit after 5% TDS deduction) is recorded, with gross amount noted for audit.
 - **Currencies:** `AED`, `AUD`, `SGD`, and `INR` are preserved verbatim and never summed across currencies.

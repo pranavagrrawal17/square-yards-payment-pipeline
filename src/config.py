@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
-# Input directories (staged from sq/ and abc/ preserving originals untouched)
+# Input directories (user-supplied PDFs; excluded from git for privacy)
 MAILS_DIR = ROOT_DIR / "inputs" / "mails"
 MAILS_FETCHED_DIR = ROOT_DIR / "inputs" / "mails_fetched"
 ATTACHMENTS_DIR = ROOT_DIR / "inputs" / "attachments"
@@ -95,21 +95,18 @@ MAIL_SEARCH_QUERY = os.getenv("MAIL_SEARCH_QUERY", 'SUBJECT "[TEST"')
 GMAIL_OAUTH_CREDENTIALS_JSON = os.getenv("GMAIL_OAUTH_CREDENTIALS_JSON", "")
 GMAIL_OAUTH_TOKEN_JSON = os.getenv("GMAIL_OAUTH_TOKEN_JSON", "")
 
-# Tool binaries (fall back to /opt/homebrew/bin if not on PATH)
-def find_binary(name: str) -> str:
+# Tool binaries (resolved from PATH, with optional env var override)
+def find_binary(name: str, env_var: str) -> str:
     import shutil
-    found = shutil.which(name)
-    if found:
-        return found
-    for candidate in (f"/opt/homebrew/bin/{name}", f"/usr/local/bin/{name}"):
-        if os.path.exists(candidate):
-            return candidate
-    return name
+    override = os.getenv(env_var, "").strip()
+    if override:
+        return override
+    return shutil.which(name) or name
 
-PDFTOTEXT_BIN = find_binary("pdftotext")
-PDFIMAGES_BIN = find_binary("pdfimages")
-PDFTOPPM_BIN = find_binary("pdftoppm")
-TESSERACT_BIN = find_binary("tesseract")
+PDFTOTEXT_BIN = find_binary("pdftotext", "PDFTOTEXT_BIN")
+PDFIMAGES_BIN = find_binary("pdfimages", "PDFIMAGES_BIN")
+PDFTOPPM_BIN = find_binary("pdftoppm", "PDFTOPPM_BIN")
+TESSERACT_BIN = find_binary("tesseract", "TESSERACT_BIN")
 
 # Mapping from attachment PDF filename -> (source_test, receiving_account_hint, doc_type)
 ATTACHMENT_METADATA = {
