@@ -1,16 +1,15 @@
 # Evaluation Report — Builder Payment Extraction Pipeline
 
-## Headline Metrics
+## Summary
 
-> **Auto-accepted rows are 100.0% exact-match correct (229/229 evaluated accepted rows); 31.8% of extracted non-rejected entries (107/336) are routed to the human Review queue.**
+- **Accepted rows (`Payments.csv`):** 229. On the labelled ground truth, 0 accepted rows were wrong.
+- **Overall:** 9 expected rows were not captured by the pipeline, and the scanned `amount` field has 10 false positives (all 10 are in `Review.csv`, not `Payments.csv`). Each miss and false positive is listed below.
+- **Review rows (`Review.csv`):** 107. **Excluded rows (`Excluded.csv`):** 166.
 
 - **Ground-truth actionable rows evaluated:** 337 (plus 9 marked exclusion/trap rows)
-- **Pipeline outputs:** `229` Accepted (`Payments.csv`) | `107` Review (`Review.csv`) | `166` Excluded/Rejected (`Excluded.csv`)
 - **Auto-accept rate (among non-rejected rows):** 68.2% (229/336)
 - **Review rate (among non-rejected rows):** 31.8% (107/336)
-- **Auto-accept error rate (on GT-matched accepted rows):** 0.0% (0 errors)
 - **Accepted rows not in GT subset:** 0
-- **Missed GT actionable rows:** 9
 
 ## Field-Level Precision & Recall
 
@@ -55,14 +54,27 @@
 | 9c. Test 19 cheque register -> review & returned excluded | PASS | 11 uncleared cheques routed to Review; Harvanta returned cheque excluded |
 | 9d. Test 20 Lumivara reversal linked (PLMVN62026121910485) | PASS | Original credit flagged reversed_on_statement for operator confirmation |
 
-## Missed Ground-Truth Rows
+## Missed Ground-Truth Rows (9)
 
-- `TEST 08` | `DLTNR52026121072718` | Brindavelle | 799000.00 | 2026-12-10 | trap=`normal`
-- `TEST 19` | `076417` | Pravella | 103000.00 | 2026-12-18 | trap=`cheque_uncleared`
-- `TEST 19` | `676519` | Corvanta | 161000.00 | 2026-12-18 | trap=`cheque_uncleared`
-- `TEST 19` | `966636` | Bellomira | 203500.00 | 2026-12-19 | trap=`cheque_uncleared`
-- `TEST 19` | `855509` | Tarangelle | 341000.00 | 2026-12-20 | trap=`cheque_uncleared`
-- `TEST 19` | `090385` | Girivanta | 191000.00 | 2026-12-20 | trap=`cheque_uncleared`
-- `TEST 17` | `CMS5025925654` | Bellomira | 500910.00 | 2026-12-17 | trap=`unknown_builder`
-- `TEST 15` | `PLMVN62026121350018` | Krishmora | 281000.00 | 2026-12-14 | trap=`old_format_noise`
-- `TEST 15` | `494255269416` | Kestovar Housing | 170000.00 | 2026-12-13 | trap=`old_format_noise`
+- `TEST 08` | `test 8.pdf` | ref `DLTNR52026121072718` | Brindavelle | `799000.00` | `2026-12-10` | trap=`normal`
+- `TEST 19` | `Cheque_register.pdf` | ref `076417` | Pravella | `103000.00` | `2026-12-18` | trap=`cheque_uncleared`
+- `TEST 19` | `Cheque_register.pdf` | ref `676519` | Corvanta | `161000.00` | `2026-12-18` | trap=`cheque_uncleared`
+- `TEST 19` | `Cheque_register.pdf` | ref `966636` | Bellomira | `203500.00` | `2026-12-19` | trap=`cheque_uncleared`
+- `TEST 19` | `Cheque_register.pdf` | ref `855509` | Tarangelle | `341000.00` | `2026-12-20` | trap=`cheque_uncleared`
+- `TEST 19` | `Cheque_register.pdf` | ref `090385` | Girivanta | `191000.00` | `2026-12-20` | trap=`cheque_uncleared`
+- `TEST 17` | `Deltanova_Capital_17Dec.pdf` | ref `CMS5025925654` | Bellomira | `500910.00` | `2026-12-17` | trap=`unknown_builder`
+- `TEST 15` | `EASTMERE_PRINT.pdf` | ref `PLMVN62026121350018` | Krishmora | `281000.00` | `2026-12-14` | trap=`old_format_noise`
+- `TEST 15` | `EASTMERE_PRINT.pdf` | ref `494255269416` | Kestovar Housing | `170000.00` | `2026-12-13` | trap=`old_format_noise`
+
+## Scanned `amount` False Positives (10, all routed to `Review.csv`)
+
+- `TEST 19` | `Cheque_register.pdf` | `test19_cheque_s1_002` | ref `315462` | extracted `5462280500.00` vs ground truth `280500.00` | status=`review` | flags=`ditto_date_inherited; irregular_comma_grouping; cheque_uncleared; handwritten_ocr; low_ocr_confidence`
+- `TEST 19` | `Cheque_register.pdf` | `test19_cheque_s1_004` | ref `030588` | extracted `88116000.00` vs ground truth `116000.00` | status=`review` | flags=`irregular_comma_grouping; cheque_uncleared; handwritten_ocr; low_ocr_confidence`
+- `TEST 19` | `Cheque_register.pdf` | `test19_cheque_s1_006` | ref `570487` | extracted `487307500.00` vs ground truth `309500.00` | status=`review` | flags=`ditto_date_inherited; irregular_comma_grouping; cheque_uncleared; handwritten_ocr; low_ocr_confidence`
+- `TEST 19` | `Cheque_register.pdf` | `test19_cheque_s1_008` | ref `272745` | extracted `2745222000.00` vs ground truth `222000.00` | status=`review` | flags=`irregular_comma_grouping; cheque_uncleared; handwritten_ocr; low_ocr_confidence`
+- `TEST 19` | `Cheque_register.pdf` | `test19_cheque_s1_011` | ref `495423` | extracted `423278500.00` vs ground truth `278500.00` | status=`review` | flags=`irregular_comma_grouping; cheque_uncleared; handwritten_ocr; low_ocr_confidence`
+- `TEST 19` | `Cheque_register.pdf` | `test19_cheque_s1_012` | ref `268320` | extracted `26832086000.00` vs ground truth `86000.00` | status=`review` | flags=`ditto_date_inherited; irregular_comma_grouping; cheque_uncleared; handwritten_ocr; low_ocr_confidence`
+- `TEST 15` | `EASTMERE_PRINT.pdf` | `test15_eastme_s1_001` | ref `CMS6488285729` | extracted `456970.00` vs ground truth `456070.00` | status=`review` | flags=`balance_mismatch; document_total_mismatch`
+- `TEST 15` | `EASTMERE_PRINT.pdf` | `test15_eastme_s1_025` | ref `CMS1776039972` | extracted `10974090.00` vs ground truth `109740.00` | status=`review` | flags=`irregular_comma_grouping; balance_mismatch; document_total_mismatch`
+- `TEST 11` | `IMG_20261213_104512.pdf` | `test11_img202_s1_010` | ref `NGTBN62026121326524` | extracted `6120.00` vs ground truth `276120.00` | status=`review` | flags=`balance_mismatch; document_total_mismatch; low_ocr_confidence`
+- `TEST 14` | `Lotusfield_combined.pdf` | `test14_lotusf_s2_032` | ref `PLMVN62026121520229` | extracted `4067792.08` vs ground truth `1067792.08` | status=`review` | flags=`balance_mismatch; document_total_mismatch; low_ocr_confidence`

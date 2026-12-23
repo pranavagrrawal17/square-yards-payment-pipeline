@@ -46,6 +46,13 @@ Unlisted attachment filenames are also accepted via content-based auto-detection
 
 The full run takes **more than 5 minutes on a normal laptop** (300 dpi grayscale rendering + Tesseract OCR across 22 scanned pages + targeted cell-OCR rescue) and prints live progress for each mail and attachment PDF. If either input folder is missing or empty, it exits non-zero without touching `outputs/`.
 
+### Summary of results
+
+- **Accepted rows (`outputs/Payments.csv`):** 229. On the labelled ground truth, 0 accepted rows were wrong.
+- **Overall:** 9 expected rows were not captured by the pipeline, and the scanned `amount` field has 10 false positives (all 10 in `outputs/Review.csv`). See [`reports/evaluation.md`](reports/evaluation.md) and [`LIMITATIONS.md`](LIMITATIONS.md) for the full list.
+- **Review rows (`outputs/Review.csv`):** 107. **Excluded rows (`outputs/Excluded.csv`):** 166.
+- *Note on ground-truth independence:* see [`labels/README.md`](labels/README.md).
+
 ---
 
 An offline, auditable, production-style pipeline that extracts builder payment receipts from Gmail-printed operations emails (`Test 01–08`, `Test 12` body) and scanned PDF attachments (`Test 09–20`, 14 PDFs / 22 pages), normalizes Indian & multi-currency formats, verifies running balances and stated totals, catches duplicates/corrections/supersessions, and routes uncertain rows to a human **Review** queue with cropped source-image evidence — writing idempotently to a 5-tab CSV mirror and (optionally) Google Sheets.

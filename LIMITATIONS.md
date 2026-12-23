@@ -1,6 +1,6 @@
 # Limitations & Next Steps
 
-This pipeline optimizes for **zero silent errors** in the automated `Payments` sheet: when OCR quality, column alignment, balance checks, or builder matching fall below threshold, the row is routed to `Review` with a source crop rather than guessed.
+This pipeline routes uncertain rows to `Review` with a source crop rather than guessing: when OCR quality, column alignment, balance checks, or builder matching fall below threshold, rows are held for human review. On the labelled ground truth (`labels/ground_truth.csv`), 0 of 229 accepted rows were wrong, 9 expected rows were not captured, and the scanned `amount` field had 10 false positives (all held in `Review.csv`). See [`labels/README.md`](labels/README.md) regarding label independence.
 
 ---
 
@@ -33,6 +33,35 @@ This pipeline optimizes for **zero silent errors** in the automated `Payments` s
 
 8. **Test 04 / Test 10 Cross-Source Exact Match Dependency**
    - Two narrative items (`Test 04` Tulvana split to `Eastmere Capital` and unknown `~3 L` deposit in `Silvermoor`) intentionally stay in `Review` because Eastmere's 14 Dec scan is unreadable and the unknown deposit has no payer/UTR.
+
+---
+
+## Missed Expected Rows (9)
+
+The following 9 ground-truth rows were not matched by their reference/amount in the pipeline outputs:
+
+1. `TEST 08` (`test 8.pdf`) — ref `DLTNR52026121072718` (Brindavelle, `799000.00`, `2026-12-10`): OCR read `DLTNRS` instead of `DLTNR5` in the Ref column, so the row landed in `Review.csv` (`test08_s1_002`) with `missing_bank_reference`.
+2. `TEST 19` (`Cheque_register.pdf`) — ref `076417` (Pravella, `103000.00`, `2026-12-18`): handwritten cheque digits misread by Tesseract.
+3. `TEST 19` (`Cheque_register.pdf`) — ref `676519` (Corvanta, `161000.00`, `2026-12-18`): handwritten cheque digits misread by Tesseract.
+4. `TEST 19` (`Cheque_register.pdf`) — ref `966636` (Bellomira, `203500.00`, `2026-12-19`): handwritten cheque digits misread by Tesseract.
+5. `TEST 19` (`Cheque_register.pdf`) — ref `855509` (Tarangelle, `341000.00`, `2026-12-20`): handwritten cheque digits misread by Tesseract.
+6. `TEST 19` (`Cheque_register.pdf`) — ref `090385` (Girivanta, `191000.00`, `2026-12-20`): handwritten cheque digits misread by Tesseract.
+7. `TEST 17` (`Deltanova_Capital_17Dec.pdf`) — ref `CMS5025925654` (Bellomira, `500910.00`, `2026-12-17`): `"FILE COPY"` watermark corrupted `CMS/` into `CMSICMS5025925654`, so the row landed in `Review.csv` with `missing_bank_reference`.
+8. `TEST 15` (`EASTMERE_PRINT.pdf`) — ref `PLMVN62026121350018` (Krishmora, `281000.00`, `2026-12-14`): legacy noise corrupted the UTR/narration alignment.
+9. `TEST 15` (`EASTMERE_PRINT.pdf`) — ref `494255269416` (Kestovar Housing, `170000.00`, `2026-12-13`): row SL 1 dropped by full-page Tesseract on the noisy legacy printout.
+
+## Scanned `amount` False Positives (10, all in `Review.csv`)
+
+1. `TEST 19` (`Cheque_register.pdf`, `test19_cheque_s1_002`, ref `315462`): extracted `5462280500.00` vs ground truth `280500.00` (cheque digits glued into amount by OCR).
+2. `TEST 19` (`Cheque_register.pdf`, `test19_cheque_s1_004`, ref `030588`): extracted `88116000.00` vs ground truth `116000.00`.
+3. `TEST 19` (`Cheque_register.pdf`, `test19_cheque_s1_006`, ref `570487`): extracted `487307500.00` vs ground truth `309500.00`.
+4. `TEST 19` (`Cheque_register.pdf`, `test19_cheque_s1_008`, ref `272745`): extracted `2745222000.00` vs ground truth `222000.00`.
+5. `TEST 19` (`Cheque_register.pdf`, `test19_cheque_s1_011`, ref `495423`): extracted `423278500.00` vs ground truth `278500.00`.
+6. `TEST 19` (`Cheque_register.pdf`, `test19_cheque_s1_012`, ref `268320`): extracted `26832086000.00` vs ground truth `86000.00`.
+7. `TEST 15` (`EASTMERE_PRINT.pdf`, `test15_eastme_s1_001`, ref `CMS6488285729`): extracted `456970.00` vs ground truth `456070.00` (caught by `balance_mismatch`).
+8. `TEST 15` (`EASTMERE_PRINT.pdf`, `test15_eastme_s1_025`, ref `CMS1776039972`): extracted `10974090.00` vs ground truth `109740.00` (comma misread for dot; caught by `balance_mismatch`).
+9. `TEST 11` (`IMG_20261213_104512.pdf`, `test11_img202_s1_010`, ref `NGTBN62026121326524`): extracted `6120.00` vs ground truth `276120.00` (dropped leading `27`; caught by `balance_mismatch`).
+10. `TEST 14` (`Lotusfield_combined.pdf`, `test14_lotusf_s2_032`, ref `PLMVN62026121520229`): extracted `4067792.08` vs ground truth `1067792.08` (`1` misread as `4`; caught by `balance_mismatch`).
 
 ---
 

@@ -93,6 +93,7 @@ def run_evaluation(
     review_routed = 0
     missed_gt: list[dict[str, str]] = []
     matched_pairs: list[tuple[dict[str, str], dict[str, str]]] = []
+    scan_amount_fps: list[tuple[dict[str, str], dict[str, str]]] = []
 
     for g in actionable_gt:
         grp = _test_group(g["source_test"])
@@ -179,6 +180,8 @@ def run_evaluation(
                 if pv:
                     field_stats[grp][f]["fp"] += 1
                     field_stats["overall"][f]["fp"] += 1
+                    if f == "amount" and grp == "scan":
+                        scan_amount_fps.append((g, cand))
                 if gv:
                     field_stats[grp][f]["fn"] += 1
                     field_stats["overall"][f]["fn"] += 1
@@ -232,17 +235,16 @@ def run_evaluation(
     lines = [
         "# Evaluation Report — Builder Payment Extraction Pipeline",
         "",
-        "## Headline Metrics",
+        "## Summary",
         "",
-        f"> **Auto-accepted rows are {auto_correct_pct:.1f}% exact-match correct ({auto_accept_correct}/{auto_accept_total} evaluated accepted rows); {review_rate:.1f}% of extracted non-rejected entries ({len(rev_rows)}/{total_active}) are routed to the human Review queue.**",
+        f"- **Accepted rows (`Payments.csv`):** {len(pay_rows)}. On the labelled ground truth, {len(auto_accept_errors)} accepted rows were wrong.",
+        f"- **Overall:** {len(missed_gt)} expected rows were not captured by the pipeline, and the scanned `amount` field has {len(scan_amount_fps)} false positives (all {len(scan_amount_fps)} are in `Review.csv`, not `Payments.csv`). Each miss and false positive is listed below.",
+        f"- **Review rows (`Review.csv`):** {len(rev_rows)}. **Excluded rows (`Excluded.csv`):** {len(exc_rows)}.",
         "",
         f"- **Ground-truth actionable rows evaluated:** {len(actionable_gt)} (plus {len(excluded_gt)} marked exclusion/trap rows)",
-        f"- **Pipeline outputs:** `{len(pay_rows)}` Accepted (`Payments.csv`) | `{len(rev_rows)}` Review (`Review.csv`) | `{len(exc_rows)}` Excluded/Rejected (`Excluded.csv`)",
         f"- **Auto-accept rate (among non-rejected rows):** {auto_accept_rate:.1f}% ({len(pay_rows)}/{total_active})",
         f"- **Review rate (among non-rejected rows):** {review_rate:.1f}% ({len(rev_rows)}/{total_active})",
-        f"- **Auto-accept error rate (on GT-matched accepted rows):** {auto_error_pct:.1f}% ({len(auto_accept_errors)} errors)",
         f"- **Accepted rows not in GT subset:** {len(unexpected_accepted)}",
-        f"- **Missed GT actionable rows:** {len(missed_gt)}",
         "",
         "## Field-Level Precision & Recall",
         "",
@@ -271,9 +273,20 @@ def run_evaluation(
             lines.append(f"- `{err}`")
 
     if missed_gt:
-        lines += ["", "## Missed Ground-Truth Rows", ""]
-        for m in missed_gt[:25]:
-            lines.append(f"- `{m['source_test']}` | `{m['bank_reference']}` | {m['builder_canonical']} | {m['amount']} | {m['value_date']} | trap=`{m.get('trap_type','')}`")
+        lines += ["", f"## Missed Ground-Truth Rows ({len(missed_gt)})", ""]
+        for m in missed_gt:
+            lines.append(
+                f"- `{m['source_test']}` | `{m['source_file']}` | ref `{m['bank_reference']}` | "
+                f"{m['builder_canonical']} | `{m['amount']}` | `{m['value_date']}` | trap=`{m.get('trap_type','')}`"
+            )
+
+    if scan_amount_fps:
+        lines += ["", f"## Scanned `amount` False Positives ({len(scan_amount_fps)}, all routed to `Review.csv`)", ""]
+        for g, c in scan_amount_fps:
+            lines.append(
+                f"- `{g['source_test']}` | `{g['source_file']}` | `{c['record_id']}` | ref `{g['bank_reference']}` | "
+                f"extracted `{c['amount']}` vs ground truth `{_norm_amt(g['amount'])}` | status=`{c['status']}` | flags=`{c['flags']}`"
+            )
 
     report_path.parent.mkdir(parents=True, exist_ok=True)
     md = "\n".join(lines) + "\n"
